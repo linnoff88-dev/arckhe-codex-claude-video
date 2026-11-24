@@ -1,6 +1,6 @@
-{
+﻿{
   "id": "codex-claude",
-  "title": "Codex + Claude · usar los dos juntos",
+  "title": "Codex + Claude Â· usar los dos juntos",
   "engine": "v2",
   "source_repo": "/home/nmaldaner/projetos/codex-claude-video",
   "output": "/home/nmaldaner/projetos/output/codex-claude-video/es-v2",
@@ -8,7 +8,7 @@
   "languages": [
     "es"
   ],
-  "github_repo": "inematds/codex-claude-video",
+  "github_repo": "linnoff88-dev/codex-claude-video",
   "release_tag": "video-v2.0.0",
   "hyperframes": "0.8.77"
 }

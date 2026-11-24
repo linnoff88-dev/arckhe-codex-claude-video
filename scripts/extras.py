@@ -1,9 +1,9 @@
-"""Versões derivadas do v2 (sem nova geração no HeyGen):
-- essencial 16:9: cenas 1-4 + 10-11 cortadas do vídeo completo v2, legendas deslocadas;
-- reel 9:16: cenas 1, 2 e 11 — manchete no topo, avatar no meio (legenda na altura do peito),
-  animação v2 recortada (sem o canto do avatar nem a legenda de baixo) na base.
+"""VersÃµes derivadas do v2 (sem nova geraÃ§Ã£o no HeyGen):
+- essencial 16:9: cenas 1-4 + 10-11 cortadas do vÃ­deo completo v2, legendas deslocadas;
+- reel 9:16: cenas 1, 2 e 11 â€” manchete no topo, avatar no meio (legenda na altura do peito),
+  animaÃ§Ã£o v2 recortada (sem o canto do avatar nem a legenda de baixo) na base.
 Corta nas divisas de cena medidas (align/*.json). Tudo local, ffmpeg.
-Idioma: EXTRAS_LANG=pt|en|es (padrão pt). EN/ES leem <lang>-v1/<lang>-v2 e saem com sufixo -<lang>."""
+Idioma: EXTRAS_LANG=pt|en|es (padrÃ£o pt). EN/ES leem <lang>-v1/<lang>-v2 e saem com sufixo -<lang>."""
 import json, os, re, subprocess
 from pathlib import Path
 
@@ -15,13 +15,13 @@ FULL = V2 / f'final/codex-claude-{LANG}.mp4'
 B1 = json.loads((V2 / f'align/{LANG}-b01.json').read_text())['starts']
 B2 = json.loads((V2 / f'align/{LANG}-b02.json').read_text())['starts']
 D1 = float(json.loads((V2 / 'verification/blocos-downloads.json').read_text())[f'{LANG}-b01']['duration'])
-# Textos do reel por idioma: kicker, manchetes (a 2ª entra na deixa `virada`), CTA
+# Textos do reel por idioma: kicker, manchetes (a 2Âª entra na deixa `virada`), CTA
 TXT = {
-    'pt': dict(kicker='CLAUDE + CODEX · USAR OS DOIS JUNTOS', virada='um planeja', cta='Saiba mais no inema.club',
-               heads=['A IA aprova{N}o próprio plano.', 'Um planeja.{N}O outro critica.', 'Mesmo briefing.{N}Artefato real.', 'Comece hoje.{N}Duas rodadas.']),
-    'en': dict(kicker='CLAUDE + CODEX · USING BOTH TOGETHER', virada='one plans', cta='Learn more at inema.club',
+    'pt': dict(kicker='CLAUDE + CODEX Â· USAR OS DOIS JUNTOS', virada='um planeja', cta='Saiba mais no ARCKHÉ AI',
+               heads=['A IA aprova{N}o prÃ³prio plano.', 'Um planeja.{N}O outro critica.', 'Mesmo briefing.{N}Artefato real.', 'Comece hoje.{N}Duas rodadas.']),
+    'en': dict(kicker='CLAUDE + CODEX Â· USING BOTH TOGETHER', virada='one plans', cta='Learn more at ARCKHÉ AI',
                heads=['AI approves{N}its own plan.', 'One plans.{N}The other critiques.', 'Same brief.{N}Real artifact.', 'Start today.{N}Two rounds.']),
-    'es': dict(kicker='CLAUDE + CODEX · USAR LOS DOS JUNTOS', virada='uno planifica', cta='Más información en inema.club',
+    'es': dict(kicker='CLAUDE + CODEX Â· USAR LOS DOS JUNTOS', virada='uno planifica', cta='MÃ¡s informaciÃ³n en ARCKHÉ AI',
                heads=['La IA aprueba{N}su propio plan.', 'Uno planifica.{N}El otro critica.', 'Mismo briefing.{N}Resultado real.', 'Empieza hoy.{N}Dos rondas.']),
 }[LANG]
 
@@ -40,7 +40,7 @@ def cues(srt):
 
 
 def cut_cues(srt, segs):
-    """segs: [(a,b)] no tempo da fonte -> cues deslocados para o tempo de saída."""
+    """segs: [(a,b)] no tempo da fonte -> cues deslocados para o tempo de saÃ­da."""
     out, off = [], 0.0
     for a, b in segs:
         for s, e, t in cues(srt):
@@ -103,15 +103,15 @@ def reel():
     seg2 = (B2[5], B2[6])                          # cena 11 (bloco 2)
     total = sum(b - a for a, b in segs1) + seg2[1] - seg2[0]
     t2, t3 = B1[1], B1[2]
-    # 2ª manchete na deixa falada (PT medido em 12,2 s; EN/ES lidos da legenda do bloco 1)
+    # 2Âª manchete na deixa falada (PT medido em 12,2 s; EN/ES lidos da legenda do bloco 1)
     vira = 12.2 if LANG == 'pt' else next(s for s, e, t in cues(V2 / f'final/{LANG}-b01/captions.srt') if TXT['virada'] in t.lower())
     h = [x.replace('{N}', '{\\N}' + AMB) for x in TXT['heads']]
-    heads = [(0, vira, h[0]), (vira, t2, h[1]), (t2, t3, h[2]), (t3, total - 5, h[3])]  # o frame 0 já é a capa
+    heads = [(0, vira, h[0]), (vira, t2, h[1]), (t2, t3, h[2]), (t3, total - 5, h[3])]  # o frame 0 jÃ¡ Ã© a capa
     ev = [f'Dialogue: 0,{ass_t(0)},{ass_t(total)},Kicker,,0,0,0,,{TXT["kicker"]}']
     for a, b, t in heads:
         fade = r'{\fad(0,180)}' if a == 0 else r'{\fad(220,180)\move(540,230,540,190,0,260)}'
         ev.append(f'Dialogue: 0,{ass_t(a)},{ass_t(b)},Head,,0,0,0,,{fade}{t.replace("{\\N}", chr(92) + "N")}')
-    ev.append(f'Dialogue: 0,{ass_t(total - 5)},{ass_t(total)},Head,,0,0,0,,{{\\fad(220,0)}}eventos.inema.pro\\N{AMB}/codex-claude')
+    ev.append(f'Dialogue: 0,{ass_t(total - 5)},{ass_t(total)},Head,,0,0,0,,{{\\fad(220,0)}}eventos.ARCKHÉ.pro\\N{AMB}/codex-claude')
     ev.append(f'Dialogue: 1,{ass_t(total - 5)},{ass_t(total)},Cta,,0,0,0,,{{\\fad(220,0)}}{TXT["cta"]}')
     caps = cut_cues(V2 / f'final/{LANG}-b01/captions.srt', segs1)
     off = sum(b - a for a, b in segs1)

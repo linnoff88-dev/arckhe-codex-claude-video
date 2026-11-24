@@ -1,8 +1,8 @@
-﻿# Codex + Claude em vÃ­deo
+# Codex + Claude em vÃ­deo
 
-VÃ­deo explicativo, com avatar e voz do Nei, da Ã¡rea **[Codex + Claude Â· usar os dois juntos e todos os projetos](https://eventos.inema.pro/codex-claude/)** do INEMA: os seis nÃ­veis do kit Use Both, quem faz o quÃª, as trÃªs formas de ligar Claude e Codex, como os cursos e kits do INEMA se integram e todos os recursos abertos sobre o tema.
+VÃ­deo explicativo, com avatar e voz do Nei, da Ã¡rea **[Codex + Claude Â· usar os dois juntos e todos os projetos](https://eventos.ARCKHÉ.pro/codex-claude/)** do ARCKHÉ: os seis nÃ­veis do kit Use Both, quem faz o quÃª, as trÃªs formas de ligar Claude e Codex, como os cursos e kits do ARCKHÉ se integram e todos os recursos abertos sobre o tema.
 
-**[â–¶ Assistir](https://inematds.github.io/codex-claude-video/videos/)** Â· [â–¶ English](https://inematds.github.io/codex-claude-video/videos/en/) Â· [â–¶ EspaÃ±ol](https://inematds.github.io/codex-claude-video/videos/es/)
+**[â–¶ Assistir](https://linnoff88-dev.github.io/ Â· [â–¶ English](https://linnoff88-dev.github.io/ Â· [â–¶ EspaÃ±ol](https://linnoff88-dev.github.io/
 
 As versÃµes em inglÃªs e espanhol tÃªm avatar e voz do Nei no idioma, com animaÃ§Ãµes e legendas traduzidas. Foram geradas pelo estÃºdio do HeyGen (assinatura), sem API, a partir de `roteiro/en.json` e `roteiro/es.json`.
 
@@ -22,26 +22,26 @@ As versÃµes em inglÃªs e espanhol tÃªm avatar e voz do Nei no idioma, com 
 6. TrÃªs formas de conectar os dois e o custo do `/goal`.
 7. Como tudo se integra: entender â†’ migrar â†’ usar juntos â†’ automatizar.
 8. claudex Ã— Use Both.
-9. Caso real: imagem com o Codex no INEMA.
+9. Caso real: imagem com o Codex no ARCKHÉ.
 10. Os recursos: 6 cursos, kits e referÃªncias.
 11. Comece agora.
 
 ## Recursos citados
 
-- Cursos: [Claude â†’ Codex](https://inematds.github.io/curso-claude-codex/) Â· [Codex BÃ¡sico](https://inematds.github.io/codexbasico/) Â· [Master Codex](https://inematds.github.io/mastercodex/) Â· [iClaudeX](https://inematds.github.io/iclaudex/) Â· [MakeClaudeX](https://inematds.github.io/makeclaudex/) Â· [DeepClaudeX](https://inematds.github.io/deepclaudex/)
-- Kits e referÃªncias: [agente-claude-codex](https://inematds.github.io/agente-claude-codex/guia/) Â· [Use Both](https://inematds.github.io/use-both-claude-codex/guia/) Â· [claudex](https://github.com/inematds/claudex) Â· [Codex Cheat Sheet](https://inematds.github.io/codex-cheat-sheet/guia/)
-- Ãrea: [eventos.inema.pro/codex-claude](https://eventos.inema.pro/codex-claude/) (PT Â· EN Â· ES)
+- Cursos: [Claude â†’ Codex](https://linnoff88-dev.github.io/ Â· [Codex BÃ¡sico](https://linnoff88-dev.github.io/ Â· [Master Codex](https://linnoff88-dev.github.io/ Â· [iClaudeX](https://linnoff88-dev.github.io/ Â· [MakeClaudeX](https://linnoff88-dev.github.io/ Â· [DeepClaudeX](https://linnoff88-dev.github.io/
+- Kits e referÃªncias: [agente-claude-codex](https://linnoff88-dev.github.io/ Â· [Use Both](https://linnoff88-dev.github.io/ Â· [claudex](https://github.com/linnoff88-dev/claudex) Â· [Codex Cheat Sheet](https://linnoff88-dev.github.io/
+- Ãrea: [eventos.ARCKHÉ.pro/codex-claude](https://eventos.ARCKHÉ.pro/codex-claude/) (PT Â· EN Â· ES)
 
 ## Como foi produzido
 
-Com o [Explicavideos v2](https://inematds.github.io/explicavideos/guia/): roteiro por cena (`roteiro/pt.json`), avatar e voz gerados no HeyGen pela assinatura, transcriÃ§Ã£o local com Whisper, animaÃ§Ãµes explicativas sincronizadas Ã  fala (`roteiro/visual-v2/`) e render local com HyperFrames. Os MP4 e as legendas ficam no [Release](https://github.com/inematds/codex-claude-video/releases), nÃ£o no repositÃ³rio.
+Com o [Explicavideos v2](https://linnoff88-dev.github.io/ roteiro por cena (`roteiro/pt.json`), avatar e voz gerados no HeyGen pela assinatura, transcriÃ§Ã£o local com Whisper, animaÃ§Ãµes explicativas sincronizadas Ã  fala (`roteiro/visual-v2/`) e render local com HyperFrames. Os MP4 e as legendas ficam no [Release](https://github.com/linnoff88-dev/codex-claude-video/releases), nÃ£o no repositÃ³rio.
 
 NÃ­veis e cartÃ£o de rotas resumidos do kit *Use Both: Claude + Codex Workflow Kit*, de Prompt Advisers / Mark Kashef (licenÃ§a MIT). Recurso educacional independente, nÃ£o Ã© produto da OpenAI nem da Anthropic.
 
 ---
 
-ConteÃºdo aberto do [INEMA.CLUB](https://inema.club).
+ConteÃºdo aberto do [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 
-Projeto adaptado da comunidade INEMA TDS - Marca Arckhe
+Projeto adaptado da comunidade ARCKHÉ TDS - Marca Arckhe
