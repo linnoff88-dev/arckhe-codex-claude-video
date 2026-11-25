@@ -2,11 +2,11 @@
   "block": "en-b02",
   "scenes": {
     "6": {
-      "takeaway": "Optimistic plans, pessimistic finds the flaw â€” with a **real limit**.",
+      "takeaway": "Optimistic plans, pessimistic finds the flaw ê¢â¬â with a **real limit**.",
       "shots": [
         {
           "type": "bullets",
-          "at": "Mark Kashefâ€™s video shows",
+          "at": "Mark Kashefê¢â¬â¢s video shows",
           "title": "3 WAYS TO CONNECT THE TWO",
           "layout": "column",
           "items": [
@@ -16,7 +16,7 @@
               "at": "The official Codex plugin"
             },
             {
-              "text": "One **CLI** calls the other â†’ response saved to **.md**",
+              "text": "One **CLI** calls the other ê¢â â response saved to **.md**",
               "icon": "terminal",
               "at": "One CLI calling the other"
             },
@@ -30,11 +30,11 @@
         {
           "type": "terminal",
           "at": "with the response saved to",
-          "title": "CLAUDE â‡„ CODEX, READ ONLY",
+          "title": "CLAUDE ê¢â¡â CODEX, READ ONLY",
           "lines": [
             {
               "type": "comment",
-              "text": "# Claude â†’ Codex",
+              "text": "# Claude ê¢â â Codex",
               "at": "with the response saved to"
             },
             {
@@ -44,7 +44,7 @@
             },
             {
               "type": "comment",
-              "text": "# Codex â†’ Claude",
+              "text": "# Codex ê¢â â Claude",
               "at": "the other way around"
             },
             {
@@ -56,9 +56,9 @@
         },
         {
           "type": "compare",
-          "at": "In the authorâ€™s view",
+          "at": "In the authorê¢â¬â¢s view",
           "left": {
-            "title": "CLAUDE Â· OPTIMISTIC",
+            "title": "CLAUDE êÂ· OPTIMISTIC",
             "at": "Claude is optimistic",
             "tone": "neutral",
             "lines": [
@@ -69,7 +69,7 @@
             ]
           },
           "right": {
-            "title": "CODEX Â· PESSIMISTIC",
+            "title": "CODEX êÂ· PESSIMISTIC",
             "at": "Codex is pessimistic",
             "tone": "good",
             "lines": [
@@ -86,9 +86,9 @@
           "items": [
             {
               "value": 5,
-              "prefix": "3â€“",
-              "suffix": "Ã—",
-              "label": "more time and tokens with Codexâ€™s /goal",
+              "prefix": "3ê¢â¬â",
+              "suffix": "êâ",
+              "label": "more time and tokens with Codexê¢â¬â¢s /goal",
               "at": "three to five times"
             }
           ]
@@ -119,13 +119,13 @@
       ]
     },
     "7": {
-      "takeaway": "The common thread: the projectâ€™s **Markdown files**.",
+      "takeaway": "The common thread: the projectê¢â¬â¢s **Markdown files**.",
       "shots": [
         {
           "type": "statement",
-          "at": "ARCKHÉâ€™s courses and projects",
-          "text": "~~separate pieces~~ â†’ **a path**",
-          "strike_at": "arenâ€™t separate pieces",
+          "at": "ARCKHêê¢â¬â¢s courses and projects",
+          "text": "~~separate pieces~~ ê¢â â **a path**",
+          "strike_at": "arenê¢â¬â¢t separate pieces",
           "then": {
             "at": "They form a path",
             "text": "A **path** in 4 steps"
@@ -137,7 +137,7 @@
           "events": [
             {
               "label": "Understand",
-              "sub": "Claude â†’ Codex Â· Codex BÃ¡sico Â· Master Codex Â· Cheat Sheet",
+              "sub": "Claude ê¢â â Codex êÂ· Codex BêÂ¡sico êÂ· Master Codex êÂ· Cheat Sheet",
               "at": "First, understand"
             },
             {
@@ -180,7 +180,7 @@
               "note": "portable state"
             },
             {
-              "path": "â†’ any runtime can read",
+              "path": "ê¢â â any runtime can read",
               "at": "any runtime can read"
             }
           ]
@@ -192,9 +192,9 @@
       "shots": [
         {
           "type": "compare",
-          "at": "So whatâ€™s the difference",
+          "at": "So whatê¢â¬â¢s the difference",
           "left": {
-            "title": "CLAUDEX Â· SOFTWARE",
+            "title": "CLAUDEX êÂ· SOFTWARE",
             "at": "claudex is software",
             "tone": "neutral",
             "lines": [
@@ -217,7 +217,7 @@
             ]
           },
           "right": {
-            "title": "USE BOTH Â· METHOD",
+            "title": "USE BOTH êÂ· METHOD",
             "at": "Use Both is a method",
             "tone": "good",
             "lines": [
@@ -264,7 +264,7 @@
             {
               "lane": 1,
               "text": "Review a **diff**",
-              "at": "elseâ€”reviewing a diff"
+              "at": "elseê¢â¬âreviewing a diff"
             },
             {
               "lane": 1,
@@ -274,7 +274,7 @@
             {
               "lane": 1,
               "text": "Switch **sessions**",
-              "at": "switching sessionsâ€”use"
+              "at": "switching sessionsê¢â¬âuse"
             }
           ]
         }
@@ -295,7 +295,7 @@
             "at": "Claude Code calls Codex"
           },
           "core": {
-            "label": "Codex Â· image_gen",
+            "label": "Codex êÂ· image_gen",
             "at": "its image generator"
           },
           "output": {
@@ -308,7 +308,7 @@
         },
         {
           "type": "bullets",
-          "at": "Thatâ€™s how",
+          "at": "Thatê¢â¬â¢s how",
           "title": "WHERE WE USE IT",
           "layout": "row",
           "items": [
@@ -385,9 +385,9 @@
       "shots": [
         {
           "type": "keyword",
-          "at": "And hereâ€™s everything",
+          "at": "And hereê¢â¬â¢s everything",
           "text": "Everything **open**",
-          "sub": "courses Â· kits Â· references",
+          "sub": "courses êÂ· kits êÂ· references",
           "sub_at": "all open"
         },
         {
@@ -397,32 +397,32 @@
           "layout": "column",
           "items": [
             {
-              "text": "**Claude â†’ Codex** Â· PT Â· EN Â· ES",
+              "text": "**Claude ê¢â â Codex** êÂ· PT êÂ· EN êÂ· ES",
               "icon": "book",
               "at": "Claude para Codex"
             },
             {
-              "text": "**Codex BÃ¡sico** Â· complete Codex CLI course",
+              "text": "**Codex BêÂ¡sico** êÂ· complete Codex CLI course",
               "icon": "terminal",
-              "at": "Codex BÃ¡sico"
+              "at": "Codex BêÂ¡sico"
             },
             {
-              "text": "**Master Codex** Â· SaaS factory with agents",
+              "text": "**Master Codex** êÂ· SaaS factory with agents",
               "icon": "gear",
               "at": "Master Codex"
             },
             {
-              "text": "**iClaudeX** Â· planning in the terminal",
+              "text": "**iClaudeX** êÂ· planning in the terminal",
               "icon": "bulb",
               "at": "planning with Claude"
             },
             {
-              "text": "**MakeClaudeX** Â· from prompt to production plugin",
+              "text": "**MakeClaudeX** êÂ· from prompt to production plugin",
               "icon": "code",
               "at": "from prompt to production"
             },
             {
-              "text": "**DeepClaudeX** Â· multi-model 70/20/10",
+              "text": "**DeepClaudeX** êÂ· multi-model 70/20/10",
               "icon": "cpu",
               "at": "multi model"
             }
@@ -472,7 +472,7 @@
       ]
     },
     "11": {
-      "takeaway": "eventos.ARCKHÉ.pro/**codex-claude**",
+      "takeaway": "eventos.ARCKHê.pro/**codex-claude**",
       "shots": [
         {
           "type": "steps",
@@ -499,9 +499,9 @@
         },
         {
           "type": "keyword",
-          "at": "Youâ€™ll find all this",
-          "text": "eventos.ARCKHÉ.pro/**codex-claude**",
-          "sub": "PT Â· EN Â· ES Â· open content from ARCKHÉ AI",
+          "at": "Youê¢â¬â¢ll find all this",
+          "text": "eventos.ARCKHê.pro/**codex-claude**",
+          "sub": "PT êÂ· EN êÂ· ES êÂ· open content from ARCKHê AI",
           "sub_at": "in Portuguese"
         }
       ]

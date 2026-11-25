@@ -10,8 +10,8 @@
       "Uno lo hace, el otro lo revisa"
     ],
     "takeaway": "No es Claude o Codex. Uno lo hace y el otro lo revisa.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/",
-    "speech": "Le pides un plan a la IA y le pides que ella misma lo revise. Lo aprueba. Siempre. El modelo que escribiÃ³ el plan, sobre todo en la misma sesiÃ³n, tiende a pensar que todo estÃ¡ bien. Soy Nei Maldaner, y la soluciÃ³n es simple: uno planifica, el otro critica. Claude y Codex se complementan cuando cada uno hace una parte y el otro revisa el resultado real. En este video te muestro cÃ³mo usar los dos juntos y todo lo que ARCKHÉ ya tiene listo sobre el tema: cursos, kits y herramientas, todos abiertos."
+    "source": "https://eventos.ARCKHê.pro/codex-claude/",
+    "speech": "Le pides un plan a la IA y le pides que ella misma lo revise. Lo aprueba. Siempre. El modelo que escribiêÂ³ el plan, sobre todo en la misma sesiêÂ³n, tiende a pensar que todo estêÂ¡ bien. Soy Nei Maldaner, y la soluciêÂ³n es simple: uno planifica, el otro critica. Claude y Codex se complementan cuando cada uno hace una parte y el otro revisa el resultado real. En este video te muestro cêÂ³mo usar los dos juntos y todo lo que ARCKHê ya tiene listo sobre el tema: cursos, kits y herramientas, todos abiertos."
   },
   {
     "chapter": "La regla",
@@ -24,50 +24,50 @@
       "Handoff y prime"
     ],
     "takeaway": "El segundo asistente recibe el mismo briefing y el archivo real.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#juntos",
-    "speech": "La base es el kit Use Both, de Mark Kashef, con licencia abierta. Organiza el trabajo con las dos herramientas en seis niveles, con prompts listos y dos skills pequeÃ±as, handoff y prime, para cambiar de asistente sin tener que explicar el proyecto otra vez. Y hay una regla que atraviesa todos los niveles: el segundo asistente recibe el mismo briefing y el archivo real. El archivo, el diff, la imagen. Nunca un resumen vago de lo que hizo el primero."
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#juntos",
+    "speech": "La base es el kit Use Both, de Mark Kashef, con licencia abierta. Organiza el trabajo con las dos herramientas en seis niveles, con prompts listos y dos skills pequeêÂ±as, handoff y prime, para cambiar de asistente sin tener que explicar el proyecto otra vez. Y hay una regla que atraviesa todos los niveles: el segundo asistente recibe el mismo briefing y el archivo real. El archivo, el diff, la imagen. Nunca un resumen vago de lo que hizo el primero."
   },
   {
     "chapter": "Los seis niveles",
     "title": "Niveles 1 a 3: debatir, generar, revisar",
     "kind": "steps",
     "labels": [
-      "1 Â· Dejar que los dos debatan",
-      "2 Â· Generar imÃ¡genes (opcional)",
-      "3 Â· Construir y revisar el diff",
-      "Como mÃ¡ximo, dos rondas"
+      "1 êÂ· Dejar que los dos debatan",
+      "2 êÂ· Generar imêÂ¡genes (opcional)",
+      "3 êÂ· Construir y revisar el diff",
+      "Como mêÂ¡ximo, dos rondas"
     ],
-    "takeaway": "Las pruebas y tu aprobaciÃ³n deciden quÃ© se incorpora.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#juntos",
-    "speech": "Nivel uno: dejar que los dos debatan. Uno escribe el plan; el otro critica el mismo archivo, solo leyendo, con evidencia y gravedad. Como mÃ¡ximo, dos rondas, porque que dos IA estÃ©n de acuerdo no es una prueba. Nivel dos, opcional: generar imÃ¡genes, solo si hay una herramienta de imagen en la sesiÃ³n; el resultado listo es el archivo real abierto al tamaÃ±o de uso. Nivel tres: dividir la construcciÃ³n y la revisiÃ³n. Uno construye en una rama y el otro revisa el diff con el briefing y las pruebas. Las pruebas y tÃº deciden quÃ© se incorpora."
+    "takeaway": "Las pruebas y tu aprobaciêÂ³n deciden quêÂ© se incorpora.",
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#juntos",
+    "speech": "Nivel uno: dejar que los dos debatan. Uno escribe el plan; el otro critica el mismo archivo, solo leyendo, con evidencia y gravedad. Como mêÂ¡ximo, dos rondas, porque que dos IA estêÂ©n de acuerdo no es una prueba. Nivel dos, opcional: generar imêÂ¡genes, solo si hay una herramienta de imagen en la sesiêÂ³n; el resultado listo es el archivo real abierto al tamaêÂ±o de uso. Nivel tres: dividir la construcciêÂ³n y la revisiêÂ³n. Uno construye en una rama y el otro revisa el diff con el briefing y las pruebas. Las pruebas y têÂº deciden quêÂ© se incorpora."
   },
   {
     "chapter": "Los seis niveles",
     "title": "Niveles 4 a 6: computadora, meta, handoff",
     "kind": "steps",
     "labels": [
-      "4 Â· Uso supervisado de la computadora",
-      "5 Â· Meta con condiciÃ³n de parada",
-      "6 Â· Handoff y prime",
-      "ContraseÃ±as y pagos, contigo"
+      "4 êÂ· Uso supervisado de la computadora",
+      "5 êÂ· Meta con condiciêÂ³n de parada",
+      "6 êÂ· Handoff y prime",
+      "ContraseêÂ±as y pagos, contigo"
     ],
-    "takeaway": "Un lÃ­mite real, no una solicitud de plazo.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#juntos",
-    "speech": "Nivel cuatro: uso supervisado de la computadora. El asistente prepara la acciÃ³n en una interfaz y se detiene antes de enviarla. Las contraseÃ±as, los pagos y los envÃ­os importantes quedan en tus manos. Nivel cinco: meta con condiciÃ³n de parada. Un objetivo con Ã©xito observable, quÃ© pruebas ejecutar, quÃ© resultado obtener y lÃ­mites de archivos, rondas y gasto. Pedir que se detenga en dos horas es una solicitud, no un lÃ­mite. Nivel seis: handoff y prime. El handoff guarda el estado en un archivo portÃ¡til, y prime hace que el siguiente asistente lea y verifique ese estado antes de continuar."
+    "takeaway": "Un lêÂ­mite real, no una solicitud de plazo.",
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#juntos",
+    "speech": "Nivel cuatro: uso supervisado de la computadora. El asistente prepara la acciêÂ³n en una interfaz y se detiene antes de enviarla. Las contraseêÂ±as, los pagos y los envêÂ­os importantes quedan en tus manos. Nivel cinco: meta con condiciêÂ³n de parada. Un objetivo con êÂ©xito observable, quêÂ© pruebas ejecutar, quêÂ© resultado obtener y lêÂ­mites de archivos, rondas y gasto. Pedir que se detenga en dos horas es una solicitud, no un lêÂ­mite. Nivel seis: handoff y prime. El handoff guarda el estado en un archivo portêÂ¡til, y prime hace que el siguiente asistente lea y verifique ese estado antes de continuar."
   },
   {
-    "chapter": "QuiÃ©n hace quÃ©",
+    "chapter": "QuiêÂ©n hace quêÂ©",
     "title": "La tarjeta de rutas",
     "kind": "compare",
     "labels": [
-      "Planificar: Claude Â· Codex critica",
-      "Construir: Claude Â· Codex revisa el diff",
-      "Bug difÃ­cil: Codex con una meta",
-      "Cambiar de sesiÃ³n: handoff + prime"
+      "Planificar: Claude êÂ· Codex critica",
+      "Construir: Claude êÂ· Codex revisa el diff",
+      "Bug difêÂ­cil: Codex con una meta",
+      "Cambiar de sesiêÂ³n: handoff + prime"
     ],
-    "takeaway": "Son decisiones editoriales, no un ranking. QuÃ©date con la ruta que dÃ© mejores pruebas.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#juntos",
-    "speech": "En la prÃ¡ctica, Â¿quiÃ©n hace quÃ©? Para planificar, Claude escribe y Codex critica las premisas, hasta llegar a un plan con alcance y pruebas de aceptaciÃ³n. Para construir una funciÃ³n, Claude la construye y Codex revisa el diff. Para un bug difÃ­cil, Codex trabaja con una meta delimitada y un punto de control humano. Para revisar un documento, cualquiera puede escribir y el otro verifica los hechos. Y para cambiar de sesiÃ³n o de modelo, handoff y prime. AtenciÃ³n: son decisiones editoriales, no un ranking medido. Prueba y quÃ©date con la ruta que dÃ© mejores pruebas."
+    "takeaway": "Son decisiones editoriales, no un ranking. QuêÂ©date con la ruta que dêÂ© mejores pruebas.",
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#juntos",
+    "speech": "En la prêÂ¡ctica, êÂ¿quiêÂ©n hace quêÂ©? Para planificar, Claude escribe y Codex critica las premisas, hasta llegar a un plan con alcance y pruebas de aceptaciêÂ³n. Para construir una funciêÂ³n, Claude la construye y Codex revisa el diff. Para un bug difêÂ­cil, Codex trabaja con una meta delimitada y un punto de control humano. Para revisar un documento, cualquiera puede escribir y el otro verifica los hechos. Y para cambiar de sesiêÂ³n o de modelo, handoff y prime. AtenciêÂ³n: son decisiones editoriales, no un ranking medido. Prueba y quêÂ©date con la ruta que dêÂ© mejores pruebas."
   },
   {
     "chapter": "Lo que aporta el video",
@@ -77,14 +77,14 @@
       "Plugin codex-plugin-cc",
       "Una CLI llama a la otra",
       "Pull request revisado",
-      "/goal: usa un lÃ­mite real"
+      "/goal: usa un lêÂ­mite real"
     ],
-    "takeaway": "El optimista planifica; el pesimista encuentra la falla. Con un lÃ­mite de verdad.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#video",
-    "speech": "El video de Mark Kashef presenta tres formas de conectar los dos. El plugin oficial de Codex para Claude Code. Una CLI llama a la otra y guarda la respuesta en un archivo Markdown: codex exec en modo de solo lectura, o claude menos p en el sentido inverso. Y un pull request que revisa el otro modelo. SegÃºn el autor, Claude es optimista y bueno para planificar, y Codex es pesimista y bueno para encontrar fallas. Una advertencia: el comando goal de Codex persigue la meta de forma exhaustiva, con tres a cinco veces mÃ¡s tiempo y tokens. Usa un lÃ­mite de verdad: timeout, presupuesto, nÃºmero de rondas."
+    "takeaway": "El optimista planifica; el pesimista encuentra la falla. Con un lêÂ­mite de verdad.",
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#video",
+    "speech": "El video de Mark Kashef presenta tres formas de conectar los dos. El plugin oficial de Codex para Claude Code. Una CLI llama a la otra y guarda la respuesta en un archivo Markdown: codex exec en modo de solo lectura, o claude menos p en el sentido inverso. Y un pull request que revisa el otro modelo. SegêÂºn el autor, Claude es optimista y bueno para planificar, y Codex es pesimista y bueno para encontrar fallas. Una advertencia: el comando goal de Codex persigue la meta de forma exhaustiva, con tres a cinco veces mêÂ¡s tiempo y tokens. Usa un lêÂ­mite de verdad: timeout, presupuesto, nêÂºmero de rondas."
   },
   {
-    "chapter": "CÃ³mo se integra todo",
+    "chapter": "CêÂ³mo se integra todo",
     "title": "Entender, migrar, trabajar juntos, automatizar",
     "kind": "flow",
     "labels": [
@@ -93,64 +93,64 @@
       "Usar los dos juntos",
       "Automatizar el debate"
     ],
-    "takeaway": "El vÃ­nculo comÃºn: los archivos Markdown del proyecto.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#integracao",
-    "speech": "Los cursos y proyectos de ARCKHÉ sobre las dos herramientas no son piezas aisladas. Forman un recorrido. Primero, entender con el curso Claude para Codex, Codex BÃ¡sico, Master Codex y Codex Cheat Sheet. DespuÃ©s, migrar o mantener la compatibilidad con el kit agente claude codex. Luego, usar los dos juntos con Use Both. Y, por Ãºltimo, automatizar el debate con claudex. El vÃ­nculo comÃºn son los archivos Markdown del proyecto: AGENTS punto md, tareas y handoffs, que cualquier runtime puede leer."
+    "takeaway": "El vêÂ­nculo comêÂºn: los archivos Markdown del proyecto.",
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#integracao",
+    "speech": "Los cursos y proyectos de ARCKHê sobre las dos herramientas no son piezas aisladas. Forman un recorrido. Primero, entender con el curso Claude para Codex, Codex BêÂ¡sico, Master Codex y Codex Cheat Sheet. DespuêÂ©s, migrar o mantener la compatibilidad con el kit agente claude codex. Luego, usar los dos juntos con Use Both. Y, por êÂºltimo, automatizar el debate con claudex. El vêÂ­nculo comêÂºn son los archivos Markdown del proyecto: AGENTS punto md, tareas y handoffs, que cualquier runtime puede leer."
   },
   {
-    "chapter": "CÃ³mo se integra todo",
-    "title": "claudex Ã— Use Both",
+    "chapter": "CêÂ³mo se integra todo",
+    "title": "claudex êâ Use Both",
     "kind": "compare",
     "labels": [
       "claudex: software",
-      "Debate automÃ¡tico hasta LGTM",
-      "Use Both: mÃ©todo",
-      "6 flujos, como mÃ¡ximo 2 rondas"
+      "Debate automêÂ¡tico hasta LGTM",
+      "Use Both: mêÂ©todo",
+      "6 flujos, como mêÂ¡ximo 2 rondas"
     ],
-    "takeaway": "Plan grande: claudex. Para lo demÃ¡s: Use Both.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#integracao",
-    "speech": "Â¿Y cuÃ¡l es la diferencia entre claudex y Use Both? claudex es software, un plugin de Claude Code: Claude escribe el PLAN punto md, Codex critica desde tres Ã¡ngulos, en un ciclo, hasta aprobarlo o llegar al nÃºmero de rondas que definas. Tiene estado y rollback. Use Both es un mÃ©todo: guÃ­a, prompts, plantillas y las dos skills, que cubren los seis flujos. Se complementan. Para un plan grande, claudex. Para lo demÃ¡s â€”revisar un diff, una meta con parada, cambiar de sesiÃ³nâ€”, Use Both."
+    "takeaway": "Plan grande: claudex. Para lo demêÂ¡s: Use Both.",
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#integracao",
+    "speech": "êÂ¿Y cuêÂ¡l es la diferencia entre claudex y Use Both? claudex es software, un plugin de Claude Code: Claude escribe el PLAN punto md, Codex critica desde tres êÂ¡ngulos, en un ciclo, hasta aprobarlo o llegar al nêÂºmero de rondas que definas. Tiene estado y rollback. Use Both es un mêÂ©todo: guêÂ­a, prompts, plantillas y las dos skills, que cubren los seis flujos. Se complementan. Para un plan grande, claudex. Para lo demêÂ¡s ê¢â¬ârevisar un diff, una meta con parada, cambiar de sesiêÂ³nê¢â¬â, Use Both."
   },
   {
     "chapter": "Un caso real",
-    "title": "ImÃ¡genes con Codex en ARCKHÉ",
+    "title": "ImêÂ¡genes con Codex en ARCKHê",
     "kind": "compare",
     "labels": [
       "codex exec + image_gen",
       "Portadas, banners, escenas",
       "Alternativa FLUX.2 klein",
-      "Verificar antes, inspeccionar despuÃ©s"
+      "Verificar antes, inspeccionar despuêÂ©s"
     ],
-    "takeaway": "En lote y de forma automÃ¡tica, con alternativa local y verificaciÃ³n del kit.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#integracao",
-    "speech": "Un caso real. En ARCKHÉ, Claude Code llama a Codex en modo no interactivo y le pide a su generador de imÃ¡genes un archivo PNG en una carpeta. AsÃ­ se crean las portadas del catÃ¡logo, los banners de las guÃ­as con texto correcto en portuguÃ©s y las escenas de los cursos. Si Codex falla, pasa automÃ¡ticamente a FLUX punto 2 klein local. Del kit adoptamos tres hÃ¡bitos: verificar la herramienta y el costo antes de generar, inspeccionar la imagen en su tamaÃ±o real y guardar versiones hermanas en vez de sobrescribir."
+    "takeaway": "En lote y de forma automêÂ¡tica, con alternativa local y verificaciêÂ³n del kit.",
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#integracao",
+    "speech": "Un caso real. En ARCKHê, Claude Code llama a Codex en modo no interactivo y le pide a su generador de imêÂ¡genes un archivo PNG en una carpeta. AsêÂ­ se crean las portadas del catêÂ¡logo, los banners de las guêÂ­as con texto correcto en portuguêÂ©s y las escenas de los cursos. Si Codex falla, pasa automêÂ¡ticamente a FLUX punto 2 klein local. Del kit adoptamos tres hêÂ¡bitos: verificar la herramienta y el costo antes de generar, inspeccionar la imagen en su tamaêÂ±o real y guardar versiones hermanas en vez de sobrescribir."
   },
   {
     "chapter": "Recursos",
     "title": "Todo lo que tienes, abierto",
     "kind": "steps",
     "labels": [
-      "6 cursos: Claude â†’ Codex, Codex BÃ¡sico, Master Codex, iClaudeX, MakeClaudeX, DeepClaudeX",
+      "6 cursos: Claude ê¢â â Codex, Codex BêÂ¡sico, Master Codex, iClaudeX, MakeClaudeX, DeepClaudeX",
       "Kits: agente-claude-codex, Use Both",
       "CLI claudex",
       "Codex Cheat Sheet"
     ],
     "takeaway": "Desde el primer comando en Codex CLI hasta orquestar varios modelos.",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#projetos",
-    "speech": "Y esto es lo que tienes a tu disposiciÃ³n, todo abierto. Seis cursos: Claude para Codex, en portuguÃ©s, inglÃ©s y espaÃ±ol; Codex BÃ¡sico, el curso completo de Codex CLI; Master Codex, la fÃ¡brica de SaaS con agentes; iClaudeX, planificaciÃ³n con Claude y Codex en la terminal; MakeClaudeX, del prompt al plugin de producciÃ³n; y DeepClaudeX, multimodelo setenta, veinte, diez. Y los kits: agente claude codex, para migrar o mantener la compatibilidad; Use Both, con los seis niveles; la CLI claudex; y Codex Cheat Sheet, la referencia rÃ¡pida. Todo con repositorio en GitHub."
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#projetos",
+    "speech": "Y esto es lo que tienes a tu disposiciêÂ³n, todo abierto. Seis cursos: Claude para Codex, en portuguêÂ©s, inglêÂ©s y espaêÂ±ol; Codex BêÂ¡sico, el curso completo de Codex CLI; Master Codex, la fêÂ¡brica de SaaS con agentes; iClaudeX, planificaciêÂ³n con Claude y Codex en la terminal; MakeClaudeX, del prompt al plugin de producciêÂ³n; y DeepClaudeX, multimodelo setenta, veinte, diez. Y los kits: agente claude codex, para migrar o mantener la compatibilidad; Use Both, con los seis niveles; la CLI claudex; y Codex Cheat Sheet, la referencia rêÂ¡pida. Todo con repositorio en GitHub."
   },
   {
     "chapter": "Empieza ahora",
     "title": "Un plan tuyo, revisado por el otro",
     "kind": "steps",
     "labels": [
-      "Una tarea pequeÃ±a",
-      "Briefing + criterio de aceptaciÃ³n",
-      "El plan de uno, la crÃ­tica del otro",
+      "Una tarea pequeêÂ±a",
+      "Briefing + criterio de aceptaciêÂ³n",
+      "El plan de uno, la crêÂ­tica del otro",
       "Handoff antes de cerrar"
     ],
-    "takeaway": "eventos.ARCKHÉ.pro/codex-claude",
-    "source": "https://eventos.ARCKHÉ.pro/codex-claude/#comece",
-    "speech": "Â¿Por dÃ³nde empezar? Elige una tarea pequeÃ±a. Escribe el briefing y el criterio de aceptaciÃ³n. PÃ­dele el plan a uno y la crÃ­tica al otro, sobre el mismo archivo, como mÃ¡ximo en dos rondas. Y, antes de cerrar la sesiÃ³n, haz el handoff. Todo esto estÃ¡ en la secciÃ³n Codex mÃ¡s Claude, en eventos punto ARCKHÉ punto pro, barra codex claude, en portuguÃ©s, inglÃ©s y espaÃ±ol. Contenido abierto de ARCKHÉ punto CLUB."
+    "takeaway": "eventos.ARCKHê.pro/codex-claude",
+    "source": "https://eventos.ARCKHê.pro/codex-claude/#comece",
+    "speech": "êÂ¿Por dêÂ³nde empezar? Elige una tarea pequeêÂ±a. Escribe el briefing y el criterio de aceptaciêÂ³n. PêÂ­dele el plan a uno y la crêÂ­tica al otro, sobre el mismo archivo, como mêÂ¡ximo en dos rondas. Y, antes de cerrar la sesiêÂ³n, haz el handoff. Todo esto estêÂ¡ en la secciêÂ³n Codex mêÂ¡s Claude, en eventos punto ARCKHê punto pro, barra codex claude, en portuguêÂ©s, inglêÂ©s y espaêÂ±ol. Contenido abierto de ARCKHê punto CLUB."
   }
 ]

@@ -2,7 +2,7 @@
   "block": "es-b02",
   "scenes": {
     "6": {
-      "takeaway": "Optimista planea, pesimista encuentra fallas â€” con **un lÃ­mite real**.",
+      "takeaway": "Optimista planea, pesimista encuentra fallas ê¢â¬â con **un lêÂ­mite real**.",
       "shots": [
         {
           "type": "bullets",
@@ -16,7 +16,7 @@
               "at": "El plugin oficial"
             },
             {
-              "text": "Una **CLI** llama a la otra â†’ respuesta en **.md**",
+              "text": "Una **CLI** llama a la otra ê¢â â respuesta en **.md**",
               "icon": "terminal",
               "at": "Una CLI llama"
             },
@@ -30,11 +30,11 @@
         {
           "type": "terminal",
           "at": "y guarda la respuesta",
-          "title": "CLAUDE â‡„ CODEX, SOLO LECTURA",
+          "title": "CLAUDE ê¢â¡â CODEX, SOLO LECTURA",
           "lines": [
             {
               "type": "comment",
-              "text": "# Claude â†’ Codex",
+              "text": "# Claude ê¢â â Codex",
               "at": "y guarda la respuesta"
             },
             {
@@ -44,7 +44,7 @@
             },
             {
               "type": "comment",
-              "text": "# Codex â†’ Claude",
+              "text": "# Codex ê¢â â Claude",
               "at": "en el sentido inverso"
             },
             {
@@ -56,9 +56,9 @@
         },
         {
           "type": "compare",
-          "at": "SegÃºn el autor",
+          "at": "SegêÂºn el autor",
           "left": {
-            "title": "CLAUDE Â· OPTIMISTA",
+            "title": "CLAUDE êÂ· OPTIMISTA",
             "at": "Claude es optimista",
             "tone": "neutral",
             "lines": [
@@ -69,7 +69,7 @@
             ]
           },
           "right": {
-            "title": "CODEX Â· PESIMISTA",
+            "title": "CODEX êÂ· PESIMISTA",
             "at": "Codex es pesimista",
             "tone": "good",
             "lines": [
@@ -86,17 +86,17 @@
           "items": [
             {
               "value": 5,
-              "prefix": "3â€“",
-              "suffix": "Ã—",
-              "label": "mÃ¡s tiempo y tokens con /goal de Codex",
+              "prefix": "3ê¢â¬â",
+              "suffix": "êâ",
+              "label": "mêÂ¡s tiempo y tokens con /goal de Codex",
               "at": "tres a cinco"
             }
           ]
         },
         {
           "type": "bullets",
-          "at": "Usa un lÃ­mite",
-          "title": "UN LÃMITE REAL",
+          "at": "Usa un lêÂ­mite",
+          "title": "UN LêÂMITE REAL",
           "layout": "row",
           "items": [
             {
@@ -110,21 +110,21 @@
               "at": "presupuesto"
             },
             {
-              "text": "**nÃºmero de rondas**",
+              "text": "**nêÂºmero de rondas**",
               "icon": "refresh",
-              "at": "nÃºmero de rondas"
+              "at": "nêÂºmero de rondas"
             }
           ]
         }
       ]
     },
     "7": {
-      "takeaway": "El vÃ­nculo comÃºn: los **archivos Markdown** del proyecto.",
+      "takeaway": "El vêÂ­nculo comêÂºn: los **archivos Markdown** del proyecto.",
       "shots": [
         {
           "type": "statement",
           "at": "Los cursos y proyectos",
-          "text": "~~piezas aisladas~~ â†’ **un recorrido**",
+          "text": "~~piezas aisladas~~ ê¢â â **un recorrido**",
           "strike_at": "no son piezas aisladas",
           "then": {
             "at": "Forman un recorrido",
@@ -137,13 +137,13 @@
           "events": [
             {
               "label": "Entender",
-              "sub": "Claude â†’ Codex Â· Codex BÃ¡sico Â· Master Codex Â· Cheat Sheet",
+              "sub": "Claude ê¢â â Codex êÂ· Codex BêÂ¡sico êÂ· Master Codex êÂ· Cheat Sheet",
               "at": "Primero, entender"
             },
             {
               "label": "Migrar o mantener la compatibilidad",
               "sub": "kit agente claude codex",
-              "at": "DespuÃ©s, migrar"
+              "at": "DespuêÂ©s, migrar"
             },
             {
               "label": "Usar los dos juntos",
@@ -159,7 +159,7 @@
         },
         {
           "type": "filetree",
-          "at": "El vÃ­nculo comÃºn",
+          "at": "El vêÂ­nculo comêÂºn",
           "root": "seu-projeto/",
           "entries": [
             {
@@ -177,10 +177,10 @@
               "path": "handoffs/",
               "kind": "dir",
               "at": "y handoffs",
-              "note": "estado portÃ¡til"
+              "note": "estado portêÂ¡til"
             },
             {
-              "path": "â†’ cualquier runtime puede leer",
+              "path": "ê¢â â cualquier runtime puede leer",
               "at": "cualquier runtime puede leer"
             }
           ]
@@ -188,13 +188,13 @@
       ]
     },
     "8": {
-      "takeaway": "Para un plan grande: **claudex**. Para lo demÃ¡s: **Use Both**.",
+      "takeaway": "Para un plan grande: **claudex**. Para lo demêÂ¡s: **Use Both**.",
       "shots": [
         {
           "type": "compare",
-          "at": "Â¿Y cuÃ¡l es la diferencia",
+          "at": "êÂ¿Y cuêÂ¡l es la diferencia",
           "left": {
-            "title": "CLAUDEX Â· SOFTWARE",
+            "title": "CLAUDEX êÂ· SOFTWARE",
             "at": "claudex es software",
             "tone": "neutral",
             "lines": [
@@ -207,7 +207,7 @@
                 "at": "Claude escribe el"
               },
               {
-                "text": "Codex critica desde **3 Ã¡ngulos**, en un ciclo",
+                "text": "Codex critica desde **3 êÂ¡ngulos**, en un ciclo",
                 "at": "critica desde tres"
               },
               {
@@ -217,13 +217,13 @@
             ]
           },
           "right": {
-            "title": "USE BOTH Â· MÃ‰TODO",
-            "at": "Use Both es un mÃ©todo",
+            "title": "USE BOTH êÂ· Mêâ°TODO",
+            "at": "Use Both es un mêÂ©todo",
             "tone": "good",
             "lines": [
               {
-                "text": "guÃ­a, prompts y plantillas",
-                "at": "guÃ­a, prompts"
+                "text": "guêÂ­a, prompts y plantillas",
+                "at": "guêÂ­a, prompts"
               },
               {
                 "text": "las dos skills **handoff** y **prime**",
@@ -246,12 +246,12 @@
           "lanes": [
             {
               "title": "CLAUDEX",
-              "sub": "debate automÃ¡tico",
+              "sub": "debate automêÂ¡tico",
               "icon": "bot"
             },
             {
               "title": "USE BOTH",
-              "sub": "lo demÃ¡s",
+              "sub": "lo demêÂ¡s",
               "icon": "box"
             }
           ],
@@ -273,15 +273,15 @@
             },
             {
               "lane": 1,
-              "text": "Cambiar de **sesiÃ³n**",
-              "at": "cambiar de sesiÃ³n"
+              "text": "Cambiar de **sesiêÂ³n**",
+              "at": "cambiar de sesiêÂ³n"
             }
           ]
         }
       ]
     },
     "9": {
-      "takeaway": "Verificar **antes**, inspeccionar **despuÃ©s**, guardar versiones **hermanas**.",
+      "takeaway": "Verificar **antes**, inspeccionar **despuêÂ©s**, guardar versiones **hermanas**.",
       "shots": [
         {
           "type": "pipeline",
@@ -295,8 +295,8 @@
             "at": "Claude Code llama"
           },
           "core": {
-            "label": "Codex Â· image_gen",
-            "at": "a su generador de imÃ¡genes"
+            "label": "Codex êÂ· image_gen",
+            "at": "a su generador de imêÂ¡genes"
           },
           "output": {
             "title": "ARCHIVO",
@@ -308,19 +308,19 @@
         },
         {
           "type": "bullets",
-          "at": "AsÃ­ se crean",
-          "title": "DÃ“NDE LO USAMOS",
+          "at": "AsêÂ­ se crean",
+          "title": "DêâNDE LO USAMOS",
           "layout": "row",
           "items": [
             {
-              "text": "**Portadas** del catÃ¡logo",
+              "text": "**Portadas** del catêÂ¡logo",
               "icon": "image",
-              "at": "las portadas del catÃ¡logo"
+              "at": "las portadas del catêÂ¡logo"
             },
             {
-              "text": "**Banners** con texto correcto en espaÃ±ol",
+              "text": "**Banners** con texto correcto en espaêÂ±ol",
               "icon": "flag",
-              "at": "los banners de las guÃ­as"
+              "at": "los banners de las guêÂ­as"
             },
             {
               "text": "**Escenas** de los cursos",
@@ -335,7 +335,7 @@
           "nodes": [
             {
               "id": "c",
-              "label": "Â¿Codex fallÃ³?",
+              "label": "êÂ¿Codex fallêÂ³?",
               "icon": "warn",
               "col": 0,
               "row": 1,
@@ -347,14 +347,14 @@
               "icon": "cpu",
               "col": 3,
               "row": 1,
-              "at": "pasa automÃ¡ticamente"
+              "at": "pasa automêÂ¡ticamente"
             }
           ],
           "edges": [
             {
               "from": "c",
               "to": "f",
-              "at": "pasa automÃ¡ticamente",
+              "at": "pasa automêÂ¡ticamente",
               "label": "fallback"
             }
           ]
@@ -362,14 +362,14 @@
         {
           "type": "steps",
           "at": "Del kit adoptamos",
-          "goal": "3 HÃBITOS DEL KIT",
+          "goal": "3 HêÂBITOS DEL KIT",
           "steps": [
             {
               "title": "Verificar la herramienta y el **costo** antes",
               "at": "verificar la herramienta"
             },
             {
-              "title": "Inspeccionar la imagen en su **tamaÃ±o real**",
+              "title": "Inspeccionar la imagen en su **tamaêÂ±o real**",
               "at": "inspeccionar la imagen"
             },
             {
@@ -387,7 +387,7 @@
           "type": "keyword",
           "at": "Y esto es lo que",
           "text": "Todo **abierto**",
-          "sub": "cursos Â· kits Â· referencias",
+          "sub": "cursos êÂ· kits êÂ· referencias",
           "sub_at": "todo abierto"
         },
         {
@@ -397,32 +397,32 @@
           "layout": "column",
           "items": [
             {
-              "text": "**Claude â†’ Codex** Â· PT Â· EN Â· ES",
+              "text": "**Claude ê¢â â Codex** êÂ· PT êÂ· EN êÂ· ES",
               "icon": "book",
               "at": "Claude para Codex"
             },
             {
-              "text": "**Codex BÃ¡sico** Â· curso completo de Codex CLI",
+              "text": "**Codex BêÂ¡sico** êÂ· curso completo de Codex CLI",
               "icon": "terminal",
-              "at": "Codex BÃ¡sico"
+              "at": "Codex BêÂ¡sico"
             },
             {
-              "text": "**Master Codex** Â· fÃ¡brica de SaaS con agentes",
+              "text": "**Master Codex** êÂ· fêÂ¡brica de SaaS con agentes",
               "icon": "gear",
               "at": "Master Codex"
             },
             {
-              "text": "**iClaudeX** Â· planificaciÃ³n con Claude",
+              "text": "**iClaudeX** êÂ· planificaciêÂ³n con Claude",
               "icon": "bulb",
-              "at": "planificaciÃ³n con Claude"
+              "at": "planificaciêÂ³n con Claude"
             },
             {
-              "text": "**MakeClaudeX** Â· del prompt al plugin de producciÃ³n",
+              "text": "**MakeClaudeX** êÂ· del prompt al plugin de producciêÂ³n",
               "icon": "code",
               "at": "del prompt al plugin"
             },
             {
-              "text": "**DeepClaudeX** Â· multimodelo 70/20/10",
+              "text": "**DeepClaudeX** êÂ· multimodelo 70/20/10",
               "icon": "cpu",
               "at": "multimodelo setenta, veinte, diez"
             }
@@ -457,9 +457,9 @@
             },
             {
               "label": "Codex Cheat Sheet",
-              "sub": "referencia rÃ¡pida",
+              "sub": "referencia rêÂ¡pida",
               "icon": "doc",
-              "at": "la referencia rÃ¡pida"
+              "at": "la referencia rêÂ¡pida"
             },
             {
               "label": "GitHub",
@@ -472,24 +472,24 @@
       ]
     },
     "11": {
-      "takeaway": "eventos.ARCKHÉ.pro/**codex-claude**",
+      "takeaway": "eventos.ARCKHê.pro/**codex-claude**",
       "shots": [
         {
           "type": "steps",
-          "at": "Â¿Por dÃ³nde empezar?",
+          "at": "êÂ¿Por dêÂ³nde empezar?",
           "goal": "EMPIEZA AHORA",
           "steps": [
             {
-              "title": "Una **tarea pequeÃ±a**",
+              "title": "Una **tarea pequeêÂ±a**",
               "at": "Elige una tarea"
             },
             {
-              "title": "**Briefing** y criterio de aceptaciÃ³n",
+              "title": "**Briefing** y criterio de aceptaciêÂ³n",
               "at": "Escribe el briefing"
             },
             {
-              "title": "El plan de uno y la **crÃ­tica del otro**",
-              "at": "PÃ­dele el plan"
+              "title": "El plan de uno y la **crêÂ­tica del otro**",
+              "at": "PêÂ­dele el plan"
             },
             {
               "title": "**Handoff** antes de cerrar",
@@ -499,10 +499,10 @@
         },
         {
           "type": "keyword",
-          "at": "Todo esto estÃ¡",
-          "text": "eventos.ARCKHÉ.pro/**codex-claude**",
-          "sub": "PT Â· EN Â· ES Â· contenido abierto de ARCKHÉ AI",
-          "sub_at": "en portuguÃ©s, inglÃ©s y espaÃ±ol"
+          "at": "Todo esto estêÂ¡",
+          "text": "eventos.ARCKHê.pro/**codex-claude**",
+          "sub": "PT êÂ· EN êÂ· ES êÂ· contenido abierto de ARCKHê AI",
+          "sub_at": "en portuguêÂ©s, inglêÂ©s y espaêÂ±ol"
         }
       ]
     }
