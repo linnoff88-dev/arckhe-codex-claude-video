@@ -2,12 +2,12 @@
   "id": "codex-claude",
   "title": "Codex + Claude Â· usar os dois juntos",
   "source_repo": "/home/nmaldaner/projetos/codex-claude-video",
-  "output": "/home/nmaldaner/projetos/output/codex-claude-video/v1",
+  "output": "/home/nmaldaner/projetos/output/arckhe-codex-claude-video/v1",
   "languages": [
     "pt"
   ],
   "scene_files": {
-    "pt": "/home/nmaldaner/projetos/output/codex-claude-video/roteiro/pt.json"
+    "pt": "/home/nmaldaner/projetos/output/arckhe-codex-claude-video/roteiro/pt.json"
   },
   "github_repo": "linnoff88-dev/codex-claude-video",
   "release_tag": "video-v1.0.0",

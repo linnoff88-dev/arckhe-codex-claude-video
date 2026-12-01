@@ -10,7 +10,7 @@ REPO = Path.home() / 'projetos/codex-claude-video'
 GH = 'linnoff88-dev/codex-claude-video'
 TAG = 'video-v2.0.0'
 BASE = f'https://github.com/{GH}/releases/download/{TAG}/'
-PAGES = 'https://linnoff88-dev.github.io/
+PAGES = 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
 AREA = 'https://eventos.ARCKHê.pro/codex-claude/'
 
 T = {
@@ -24,7 +24,7 @@ T = {
                   ('Reel 9:16', 'Para Shorts, Reels e TikTok.')],
                mp4='Baixar MP4', srt='Baixar legendas', cap='CapêÂ­tulos', rec='Recursos citados', aberto='Tudo aberto.',
                nav_area='êÂrea Codex + Claude', cursos_pt='',
-               footer='Produzido com o <a href="https://linnoff88-dev.github.io/ v2</a>. NêÂ­veis e cartêÂ£o de rotas resumidos do kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educacional independente, nêÂ£o êÂ© produto da OpenAI nem da Anthropic. ConteêÂºdo aberto do <a href="https://ARCKHê AI">ARCKHê AI</a>.',
+               footer='Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. NêÂ­veis e cartêÂ£o de rotas resumidos do kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educacional independente, nêÂ£o êÂ© produto da OpenAI nem da Anthropic. ConteêÂºdo aberto do <a href="https://ARCKHê AI">ARCKHê AI</a>.',
                rel='Codex + Claude em vêÂ­deo ê¢â¬â avatar e voz do Nei, animaêÂ§êÂµes explicativas sincronizadas êÂ  fala e legendas.'),
     'en': dict(html='en', nome='English', bandeira='EN', area=AREA + 'en/', track='English',
                title='Codex + Claude on video êÂ· ARCKHê AI',
@@ -36,7 +36,7 @@ T = {
                   ('Reel 9:16', 'For Shorts, Reels and TikTok.')],
                mp4='Download MP4', srt='Download subtitles', cap='Chapters', rec='Resources mentioned', aberto='All open.',
                nav_area='Codex + Claude section', cursos_pt='Most courses and kits are in Portuguese.',
-               footer='Made with <a href="https://linnoff88-dev.github.io/ v2</a>. Levels and route card summarized from the Use Both kit (Prompt Advisers / Mark Kashef, MIT). Independent educational resource, not a product of OpenAI or Anthropic. Open content from <a href="https://ARCKHê AI">ARCKHê AI</a>.',
+               footer='Made with <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Levels and route card summarized from the Use Both kit (Prompt Advisers / Mark Kashef, MIT). Independent educational resource, not a product of OpenAI or Anthropic. Open content from <a href="https://ARCKHê AI">ARCKHê AI</a>.',
                rel=None),
     'es': dict(html='es', nome='EspaêÂ±ol', bandeira='ES', area=AREA + 'es/', track='EspaêÂ±ol',
                title='Codex + Claude en video êÂ· ARCKHê AI',
@@ -48,14 +48,14 @@ T = {
                   ('Reel 9:16', 'Para Shorts, Reels y TikTok.')],
                mp4='Descargar MP4', srt='Descargar subtêÂ­tulos', cap='CapêÂ­tulos', rec='Recursos citados', aberto='Todo abierto.',
                nav_area='SecciêÂ³n Codex + Claude', cursos_pt='La mayorêÂ­a de los cursos y kits estêÂ¡ en portuguêÂ©s.',
-               footer='Producido con <a href="https://linnoff88-dev.github.io/ v2</a>. Niveles y tarjeta de rutas resumidos del kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educativo independiente, no es un producto de OpenAI ni de Anthropic. Contenido abierto de <a href="https://ARCKHê AI">ARCKHê AI</a>.',
+               footer='Producido con <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Niveles y tarjeta de rutas resumidos del kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educativo independiente, no es un producto de OpenAI ni de Anthropic. Contenido abierto de <a href="https://ARCKHê AI">ARCKHê AI</a>.',
                rel=None),
 }
-RECURSOS = [('Claude ê¢â â Codex', 'https://linnoff88-dev.github.io/ ('Codex BêÂ¡sico', 'https://linnoff88-dev.github.io/
-            ('Master Codex', 'https://linnoff88-dev.github.io/ ('iClaudeX', 'https://linnoff88-dev.github.io/
-            ('MakeClaudeX', 'https://linnoff88-dev.github.io/ ('DeepClaudeX', 'https://linnoff88-dev.github.io/
-            ('agente-claude-codex', 'https://linnoff88-dev.github.io/ ('Use Both', 'https://linnoff88-dev.github.io/
-            ('claudex', 'https://github.com/linnoff88-dev/claudex'), ('Codex Cheat Sheet', 'https://linnoff88-dev.github.io/
+RECURSOS = [('Claude ê¢â â Codex', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('Codex BêÂ¡sico', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
+            ('Master Codex', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('iClaudeX', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
+            ('MakeClaudeX', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('DeepClaudeX', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
+            ('agente-claude-codex', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('Use Both', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
+            ('claudex', 'https://github.com/linnoff88-dev/claudex'), ('Codex Cheat Sheet', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
 CSS = '''<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0D1321;color:#F0EBD8;font:18px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:32px 16px}
 a{color:#FFC300}h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:.4em 0}h1 b{color:#FFC300}.lead{color:#b9c3d0;max-width:780px}
 .card{background:#1D2D44;border:1px solid #3E5C76;border-radius:16px;padding:20px;margin:28px 0}.card h2{margin:0 0 4px;font-size:1.3rem}.card h2 span{color:#748CAB;font-size:1rem;font-weight:500}.meta{color:#b9c3d0;margin:0 0 12px}
@@ -160,7 +160,7 @@ def main():
     if subprocess.run(['gh', 'release', 'view', TAG, '--repo', GH], capture_output=True).returncode:
         notes = stage / 'RELEASE.md'
         notes.write_text(T['pt']['rel'] + f'\n\nAssistir: {PAGES}videos/\n\nFonte: {AREA}\n\n'
-                         'ProduêÂ§êÂ£o: https://linnoff88-dev.github.io/ (Explicavideos v2)\n\n'
+                         'ProduêÂ§êÂ£o: https://linnoff88-dev.github.io/arckhe-codex-claude-video/ (Explicavideos v2)\n\n'
                          + '\n'.join(f"- {v['title']}: {int(v['duration'] // 60)}min{int(v['duration'] % 60):02d}s" for v in todos['pt']))
         sh('gh', 'release', 'create', TAG, '--repo', GH, '--draft', '--title', 'Codex + Claude em vêÂ­deo (v2)', '--notes-file', str(notes))
     have = {a['name']: a['size'] for a in json.loads(sh('gh', 'release', 'view', TAG, '--repo', GH, '--json', 'assets'))['assets']}

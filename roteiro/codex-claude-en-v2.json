@@ -3,8 +3,8 @@
   "title": "Codex + Claude Â· using both together",
   "engine": "v2",
   "source_repo": "/home/nmaldaner/projetos/codex-claude-video",
-  "output": "/home/nmaldaner/projetos/output/codex-claude-video/en-v2",
-  "v1_output": "/home/nmaldaner/projetos/output/codex-claude-video/en-v1",
+  "output": "/home/nmaldaner/projetos/output/arckhe-codex-claude-video/en-v2",
+  "v1_output": "/home/nmaldaner/projetos/output/arckhe-codex-claude-video/en-v1",
   "languages": [
     "en"
   ],
