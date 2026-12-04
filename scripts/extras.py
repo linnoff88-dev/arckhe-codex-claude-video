@@ -1,9 +1,9 @@
-"""VersêÂµes derivadas do v2 (sem nova geraêÂ§êÂ£o no HeyGen):
-- essencial 16:9: cenas 1-4 + 10-11 cortadas do vêÂ­deo completo v2, legendas deslocadas;
-- reel 9:16: cenas 1, 2 e 11 ê¢â¬â manchete no topo, avatar no meio (legenda na altura do peito),
-  animaêÂ§êÂ£o v2 recortada (sem o canto do avatar nem a legenda de baixo) na base.
+"""Versões derivadas do v2 (sem nova geração no HeyGen):
+- essencial 16:9: cenas 1-4 + 10-11 cortadas do vídeo completo v2, legendas deslocadas;
+- reel 9:16: cenas 1, 2 e 11 — manchete no topo, avatar no meio (legenda na altura do peito),
+  animação v2 recortada (sem o canto do avatar nem a legenda de baixo) na base.
 Corta nas divisas de cena medidas (align/*.json). Tudo local, ffmpeg.
-Idioma: EXTRAS_LANG=pt|en|es (padrêÂ£o pt). EN/ES leem <lang>-v1/<lang>-v2 e saem com sufixo -<lang>."""
+Idioma: EXTRAS_LANG=pt|en|es (padrão pt). EN/ES leem <lang>-v1/<lang>-v2 e saem com sufixo -<lang>."""
 import json, os, re, subprocess
 from pathlib import Path
 
@@ -15,13 +15,13 @@ FULL = V2 / f'final/codex-claude-{LANG}.mp4'
 B1 = json.loads((V2 / f'align/{LANG}-b01.json').read_text())['starts']
 B2 = json.loads((V2 / f'align/{LANG}-b02.json').read_text())['starts']
 D1 = float(json.loads((V2 / 'verification/blocos-downloads.json').read_text())[f'{LANG}-b01']['duration'])
-# Textos do reel por idioma: kicker, manchetes (a 2êÂª entra na deixa `virada`), CTA
+# Textos do reel por idioma: kicker, manchetes (a 2ª entra na deixa `virada`), CTA
 TXT = {
-    'pt': dict(kicker='CLAUDE + CODEX êÂ· USAR OS DOIS JUNTOS', virada='um planeja', cta='Saiba mais no ARCKHê AI',
-               heads=['A IA aprova{N}o prêÂ³prio plano.', 'Um planeja.{N}O outro critica.', 'Mesmo briefing.{N}Artefato real.', 'Comece hoje.{N}Duas rodadas.']),
-    'en': dict(kicker='CLAUDE + CODEX êÂ· USING BOTH TOGETHER', virada='one plans', cta='Learn more at ARCKHê AI',
+    'pt': dict(kicker='CLAUDE + CODEX · USAR OS DOIS JUNTOS', virada='um planeja', cta='Saiba mais no ARCKHê AI',
+               heads=['A IA aprova{N}o próprio plano.', 'Um planeja.{N}O outro critica.', 'Mesmo briefing.{N}Artefato real.', 'Comece hoje.{N}Duas rodadas.']),
+    'en': dict(kicker='CLAUDE + CODEX · USING BOTH TOGETHER', virada='one plans', cta='Learn more at ARCKHê AI',
                heads=['AI approves{N}its own plan.', 'One plans.{N}The other critiques.', 'Same brief.{N}Real artifact.', 'Start today.{N}Two rounds.']),
-    'es': dict(kicker='CLAUDE + CODEX êÂ· USAR LOS DOS JUNTOS', virada='uno planifica', cta='MêÂ¡s informaciêÂ³n en ARCKHê AI',
+    'es': dict(kicker='CLAUDE + CODEX · USAR LOS DOS JUNTOS', virada='uno planifica', cta='Más información en ARCKHê AI',
                heads=['La IA aprueba{N}su propio plan.', 'Uno planifica.{N}El otro critica.', 'Mismo briefing.{N}Resultado real.', 'Empieza hoy.{N}Dos rondas.']),
 }[LANG]
 
@@ -40,7 +40,7 @@ def cues(srt):
 
 
 def cut_cues(srt, segs):
-    """segs: [(a,b)] no tempo da fonte -> cues deslocados para o tempo de saêÂ­da."""
+    """segs: [(a,b)] no tempo da fonte -> cues deslocados para o tempo de saída."""
     out, off = [], 0.0
     for a, b in segs:
         for s, e, t in cues(srt):
@@ -103,10 +103,10 @@ def reel():
     seg2 = (B2[5], B2[6])                          # cena 11 (bloco 2)
     total = sum(b - a for a, b in segs1) + seg2[1] - seg2[0]
     t2, t3 = B1[1], B1[2]
-    # 2êÂª manchete na deixa falada (PT medido em 12,2 s; EN/ES lidos da legenda do bloco 1)
+    # 2ª manchete na deixa falada (PT medido em 12,2 s; EN/ES lidos da legenda do bloco 1)
     vira = 12.2 if LANG == 'pt' else next(s for s, e, t in cues(V2 / f'final/{LANG}-b01/captions.srt') if TXT['virada'] in t.lower())
     h = [x.replace('{N}', '{\\N}' + AMB) for x in TXT['heads']]
-    heads = [(0, vira, h[0]), (vira, t2, h[1]), (t2, t3, h[2]), (t3, total - 5, h[3])]  # o frame 0 jêÂ¡ êÂ© a capa
+    heads = [(0, vira, h[0]), (vira, t2, h[1]), (t2, t3, h[2]), (t3, total - 5, h[3])]  # o frame 0 já é a capa
     ev = [f'Dialogue: 0,{ass_t(0)},{ass_t(total)},Kicker,,0,0,0,,{TXT["kicker"]}']
     for a, b, t in heads:
         fade = r'{\fad(0,180)}' if a == 0 else r'{\fad(220,180)\move(540,230,540,190,0,260)}'

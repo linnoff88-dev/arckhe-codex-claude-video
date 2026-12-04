@@ -2,7 +2,7 @@
 
 # Codex + Claude em vídeo
 
-Vídeo explicativo, com avatar e voz do Nei, da área **[Codex + Claude · usar os dois juntos e todos os projetos](https://linnoff88-dev.github.io/arckhe-codex-claude-video/codex-claude/)** do ARCKHÉ AI: os seis níveis do kit Use Both, quem faz o quê, as três formas de ligar Claude e Codex, como os cursos e kits do ARCKHÉ AI se integram e todos os recursos abertos sobre o tema.
+Vídeo explicativo, com avatar e voz do Nei, da área **[Codex + Claude · usar os dois juntos e todos os projetos](https://linnoff88-dev.github.io/arckhe-codex-claude-video/)** do ARCKHÉ AI: os seis níveis do kit Use Both, quem faz o quê, as três formas de ligar Claude e Codex, como os cursos e kits do ARCKHÉ AI se integram e todos os recursos abertos sobre o tema.
 
 **[▶ Assistir](https://linnoff88-dev.github.io/arckhe-codex-claude-video/videos/)** · [▶ English](https://linnoff88-dev.github.io/arckhe-codex-claude-video/videos/en/) · [▶ Español](https://linnoff88-dev.github.io/arckhe-codex-claude-video/videos/es/)
 
@@ -30,13 +30,13 @@ As versões em inglês e espanhol têm avatar e voz do Nei no idioma, com anima�
 
 ## Recursos citados
 
-- Cursos: [Claude → Codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/curso-claude-codex/) · [Codex Básico](https://linnoff88-dev.github.io/arckhe-codex-claude-video/codexbasico/) · [Master Codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/mastercodex/) · [iClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/iclaudex/) · [MakeClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/makeclaudex/) · [DeepClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/deepclaudex/)
-- Kits e referências: [agente-claude-codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/guia/) · [Use Both](https://linnoff88-dev.github.io/arckhe-codex-claude-video/guia/) · [claudex](https://github.com/linnoff88-dev/claudex) · [Codex Cheat Sheet](https://linnoff88-dev.github.io/arckhe-codex-claude-video/guia/)
-- Área: [eventos.https://linnoff88-dev.github.io/arckhe-codex-claude-video/codex-claude](https://linnoff88-dev.github.io/arckhe-codex-claude-video/codex-claude/) (PT · EN · ES)
+- Cursos: [Claude → Codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [Codex Básico](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [Master Codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [iClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [MakeClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [DeepClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/)
+- Kits e referências: [agente-claude-codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [Use Both](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [claudex](https://github.com/linnoff88-dev/arckhe-claudex) · [Codex Cheat Sheet](https://linnoff88-dev.github.io/arckhe-codex-claude-video/)
+- Área: [eventos.https://linnoff88-dev.github.io/arckhe-codex-claude-video/codex-claude](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) (PT · EN · ES)
 
 ## Como foi produzido
 
-Com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-codex-claude-video/guia/): roteiro por cena (`roteiro/pt.json`), avatar e voz gerados no HeyGen pela assinatura, transcrição local com Whisper, animações explicativas sincronizadas à fala (`roteiro/visual-v2/`) e render local com HyperFrames. Os MP4 e as legendas ficam no [Release](https://github.com/linnoff88-dev/arckhe-codex-claude-video/releases), não no repositório.
+Com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-codex-claude-video/): roteiro por cena (`roteiro/pt.json`), avatar e voz gerados no HeyGen pela assinatura, transcrição local com Whisper, animações explicativas sincronizadas à fala (`roteiro/visual-v2/`) e render local com HyperFrames. Os MP4 e as legendas ficam no [Release](https://github.com/linnoff88-dev/arckhe-codex-claude-video/releases), não no repositório.
 
 Níveis e cartão de rotas resumidos do kit *Use Both: Claude + Codex Workflow Kit*, de Prompt Advisers / Mark Kashef (licença MIT). Recurso educacional independente, não é produto da OpenAI nem da Anthropic.
 

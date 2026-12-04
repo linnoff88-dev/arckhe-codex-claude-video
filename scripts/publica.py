@@ -1,7 +1,7 @@
-"""Publica os 3 vêÂ­deos v2 (completo 16:9, essencial 16:9, reel 9:16) em PT, EN e ES em linnoff88-dev/codex-claude-video.
+"""Publica os 3 vídeos v2 (completo 16:9, essencial 16:9, reel 9:16) em PT, EN e ES em linnoff88-dev/codex-claude-video.
 Release video-v2.0.0 (MP4 + SRT; EN/ES com sufixo -en/-es) + Pages: videos/ (PT), videos/en/, videos/es/,
-com players, capêÂ­tulos, legendas VTT e seletor de idioma. Publica os idiomas que estiverem prontos (PT sempre).
-Idempotente: sobe sêÂ³ o que mudou de tamanho; commit sêÂ³ se houver diff."""
+com players, capítulos, legendas VTT e seletor de idioma. Publica os idiomas que estiverem prontos (PT sempre).
+Idempotente: sobe só o que mudou de tamanho; commit só se houver diff."""
 import html, json, re, subprocess, sys, time, urllib.request
 from pathlib import Path
 
@@ -14,23 +14,23 @@ PAGES = 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
 AREA = 'https://eventos.ARCKHê.pro/codex-claude/'
 
 T = {
-    'pt': dict(html='pt-BR', nome='PortuguêÂªs', bandeira='PT', area=AREA, track='PortuguêÂªs',
-               title='Codex + Claude em vêÂ­deo êÂ· ARCKHê AI',
-               meta='VêÂ­deo explicativo com avatar do Nei: usar Claude e Codex juntos ê¢â¬â os seis nêÂ­veis do Use Both, quem faz o quêÂª e todos os cursos e kits abertos do ARCKHê.',
+    'pt': dict(html='pt-BR', nome='Português', bandeira='PT', area=AREA, track='Português',
+               title='Codex + Claude em vídeo · ARCKHê AI',
+               meta='Vídeo explicativo com avatar do Nei: usar Claude e Codex juntos — os seis níveis do Use Both, quem faz o quê e todos os cursos e kits abertos do ARCKHê.',
                h1='Codex + Claude: <b>um planeja, o outro critica.</b>',
-               lead='VêÂ­deo explicativo com avatar e voz do Nei sobre usar as duas ferramentas juntas: os seis nêÂ­veis do kit Use Both, quem faz o quêÂª, as trêÂªs formas de conectar, como os cursos e kits do ARCKHê se integram ê¢â¬â e todos os recursos abertos. TrêÂªs versêÂµes: completa, essencial e reel vertical.',
-               v=[('Completo', 'Tudo o que a êÂ¡rea traz: os seis nêÂ­veis, quem faz o quêÂª, as trêÂªs formas de conectar, a integraêÂ§êÂ£o e todos os recursos.'),
-                  ('Essencial', 'O gancho, a regra, os seis nêÂ­veis, os recursos e o primeiro passo.'),
+               lead='Vídeo explicativo com avatar e voz do Nei sobre usar as duas ferramentas juntas: os seis níveis do kit Use Both, quem faz o quê, as três formas de conectar, como os cursos e kits do ARCKHê se integram — e todos os recursos abertos. Três versões: completa, essencial e reel vertical.',
+               v=[('Completo', 'Tudo o que a área traz: os seis níveis, quem faz o quê, as três formas de conectar, a integração e todos os recursos.'),
+                  ('Essencial', 'O gancho, a regra, os seis níveis, os recursos e o primeiro passo.'),
                   ('Reel 9:16', 'Para Shorts, Reels e TikTok.')],
-               mp4='Baixar MP4', srt='Baixar legendas', cap='CapêÂ­tulos', rec='Recursos citados', aberto='Tudo aberto.',
-               nav_area='êÂrea Codex + Claude', cursos_pt='',
-               footer='Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. NêÂ­veis e cartêÂ£o de rotas resumidos do kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educacional independente, nêÂ£o êÂ© produto da OpenAI nem da Anthropic. ConteêÂºdo aberto do <a href="https://ARCKHê AI">ARCKHê AI</a>.',
-               rel='Codex + Claude em vêÂ­deo ê¢â¬â avatar e voz do Nei, animaêÂ§êÂµes explicativas sincronizadas êÂ  fala e legendas.'),
+               mp4='Baixar MP4', srt='Baixar legendas', cap='Capítulos', rec='Recursos citados', aberto='Tudo aberto.',
+               nav_area='Área Codex + Claude', cursos_pt='',
+               footer='Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Níveis e cartão de rotas resumidos do kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educacional independente, não é produto da OpenAI nem da Anthropic. Conteúdo aberto do <a href="https://ARCKHê AI">ARCKHê AI</a>.',
+               rel='Codex + Claude em vídeo — avatar e voz do Nei, animações explicativas sincronizadas à fala e legendas.'),
     'en': dict(html='en', nome='English', bandeira='EN', area=AREA + 'en/', track='English',
-               title='Codex + Claude on video êÂ· ARCKHê AI',
-               meta="Explainer video with Nei's avatar: using Claude and Codex together ê¢â¬â the six levels of Use Both, who does what, and all of ARCKHê's open courses and kits.",
+               title='Codex + Claude on video · ARCKHê AI',
+               meta="Explainer video with Nei's avatar: using Claude and Codex together — the six levels of Use Both, who does what, and all of ARCKHê's open courses and kits.",
                h1='Codex + Claude: <b>one plans, the other critiques.</b>',
-               lead="Explainer video with Nei's avatar and voice on using both tools together: the six levels of the Use Both kit, who does what, the three ways to connect them, how ARCKHê's courses and kits fit together ê¢â¬â and every open resource. Three versions: full, essential and vertical reel.",
+               lead="Explainer video with Nei's avatar and voice on using both tools together: the six levels of the Use Both kit, who does what, the three ways to connect them, how ARCKHê's courses and kits fit together — and every open resource. Three versions: full, essential and vertical reel.",
                v=[('Full', 'Everything the section covers: the six levels, who does what, the three ways to connect, the integration and all resources.'),
                   ('Essential', 'The hook, the rule, the six levels, the resources and the first step.'),
                   ('Reel 9:16', 'For Shorts, Reels and TikTok.')],
@@ -38,20 +38,20 @@ T = {
                nav_area='Codex + Claude section', cursos_pt='Most courses and kits are in Portuguese.',
                footer='Made with <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Levels and route card summarized from the Use Both kit (Prompt Advisers / Mark Kashef, MIT). Independent educational resource, not a product of OpenAI or Anthropic. Open content from <a href="https://ARCKHê AI">ARCKHê AI</a>.',
                rel=None),
-    'es': dict(html='es', nome='EspaêÂ±ol', bandeira='ES', area=AREA + 'es/', track='EspaêÂ±ol',
-               title='Codex + Claude en video êÂ· ARCKHê AI',
-               meta='Video explicativo con el avatar de Nei: usar Claude y Codex juntos ê¢â¬â los seis niveles de Use Both, quiêÂ©n hace quêÂ© y todos los cursos y kits abiertos de ARCKHê.',
+    'es': dict(html='es', nome='Español', bandeira='ES', area=AREA + 'es/', track='Español',
+               title='Codex + Claude en video · ARCKHê AI',
+               meta='Video explicativo con el avatar de Nei: usar Claude y Codex juntos — los seis niveles de Use Both, quién hace qué y todos los cursos y kits abiertos de ARCKHê.',
                h1='Codex + Claude: <b>uno planifica, el otro critica.</b>',
-               lead='Video explicativo con el avatar y la voz de Nei sobre usar las dos herramientas juntas: los seis niveles del kit Use Both, quiêÂ©n hace quêÂ©, las tres formas de conectarlas, cêÂ³mo se integran los cursos y kits de ARCKHê ê¢â¬â y todos los recursos abiertos. Tres versiones: completa, esencial y reel vertical.',
-               v=[('Completo', 'Todo lo que trae la secciêÂ³n: los seis niveles, quiêÂ©n hace quêÂ©, las tres formas de conectar, la integraciêÂ³n y todos los recursos.'),
+               lead='Video explicativo con el avatar y la voz de Nei sobre usar las dos herramientas juntas: los seis niveles del kit Use Both, quién hace qué, las tres formas de conectarlas, cómo se integran los cursos y kits de ARCKHê — y todos los recursos abiertos. Tres versiones: completa, esencial y reel vertical.',
+               v=[('Completo', 'Todo lo que trae la sección: los seis niveles, quién hace qué, las tres formas de conectar, la integración y todos los recursos.'),
                   ('Esencial', 'El gancho, la regla, los seis niveles, los recursos y el primer paso.'),
                   ('Reel 9:16', 'Para Shorts, Reels y TikTok.')],
-               mp4='Descargar MP4', srt='Descargar subtêÂ­tulos', cap='CapêÂ­tulos', rec='Recursos citados', aberto='Todo abierto.',
-               nav_area='SecciêÂ³n Codex + Claude', cursos_pt='La mayorêÂ­a de los cursos y kits estêÂ¡ en portuguêÂ©s.',
+               mp4='Descargar MP4', srt='Descargar subtítulos', cap='Capítulos', rec='Recursos citados', aberto='Todo abierto.',
+               nav_area='Sección Codex + Claude', cursos_pt='La mayoría de los cursos y kits está en portugués.',
                footer='Producido con <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Niveles y tarjeta de rutas resumidos del kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educativo independiente, no es un producto de OpenAI ni de Anthropic. Contenido abierto de <a href="https://ARCKHê AI">ARCKHê AI</a>.',
                rel=None),
 }
-RECURSOS = [('Claude ê¢â â Codex', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('Codex BêÂ¡sico', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
+RECURSOS = [('Claude → Codex', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('Codex Básico', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
             ('Master Codex', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('iClaudeX', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
             ('MakeClaudeX', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('DeepClaudeX', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
             ('agente-claude-codex', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('Use Both', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
@@ -88,7 +88,7 @@ def pronto(lang):
 
 
 def videos(lang):
-    """Confere a produêÂ§êÂ£o do idioma e devolve os 3 vêÂ­deos com nomes pêÂºblicos."""
+    """Confere a produção do idioma e devolve os 3 vídeos com nomes públicos."""
     t = T[lang]; v2 = OUT / ('v2' if lang == 'pt' else f'{lang}-v2'); suf = '' if lang == 'pt' else f'-{lang}'
     rec = json.loads((v2 / f'verification/assembled-{lang}.json').read_text())
     full = Path(rec['file'])
@@ -117,12 +117,12 @@ def pagina(lang, vids, langs):
     for v in vids:
         (folder / f"{v['id']}.vtt").write_text('WEBVTT\n\n' + re.sub(r'(\d\d:\d\d:\d\d),(\d{3})', r'\1.\2', v['srt'].read_text()))
         d = f"{int(v['duration'] // 60)}min{int(v['duration'] % 60):02d}s"
-        caps = ''.join(f'<button type="button" data-time="{s}">{s // 60:02d}:{s % 60:02d} êÂ· {html.escape(c)}</button>' for s, c in v['chapters'])
+        caps = ''.join(f'<button type="button" data-time="{s}">{s // 60:02d}:{s % 60:02d} · {html.escape(c)}</button>' for s, c in v['chapters'])
         vert = ' vert' if v['ratio'] == '9/16' else ''
         cards.append(f'<section class="card{vert}" id="{v["id"]}"><h2>{v["title"]} <span>{d}</span></h2><p class="meta">{html.escape(v["desc"])}</p>'
                      f'<video controls preload="metadata" playsinline><source src="{BASE}{v["name"]}.mp4" type="video/mp4">'
                      f'<track default kind="subtitles" src="{v["id"]}.vtt" srclang="{lang}" label="{t["track"]}"></video>'
-                     f'<p><a href="{BASE}{v["name"]}.mp4">{t["mp4"]}</a> êÂ· <a href="{BASE}{v["name"]}.srt">{t["srt"]}</a></p>'
+                     f'<p><a href="{BASE}{v["name"]}.mp4">{t["mp4"]}</a> · <a href="{BASE}{v["name"]}.srt">{t["srt"]}</a></p>'
                      + (f'<details open><summary>{t["cap"]}</summary>{caps}</details>' if caps else '') + '</section>')
     links = ''.join(f'<a class="chip" href="{u}">{html.escape(n)}</a>' for n, u in RECURSOS)
     rel = lambda o: ('' if lang == 'pt' else '../') + ('' if o == 'pt' else f'{o}/')
@@ -131,7 +131,7 @@ def pagina(lang, vids, langs):
     page = f'''<!doctype html><html lang="{t['html']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{t['title']}</title><meta name="description" content="{html.escape(t['meta'])}">{alternos}
 {CSS}</head>
-<body><main><nav><span class="langs">{seletor}</span><a href="https://ARCKHê AI">ARCKHê AI</a> êÂ· <a href="{t['area']}">{t['nav_area']}</a> êÂ· <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><span class="langs">{seletor}</span><a href="https://ARCKHê AI">ARCKHê AI</a> · <a href="{t['area']}">{t['nav_area']}</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>{t['h1']}</h1>
 <p class="lead">{t['lead']}</p>
 {''.join(cards)}
@@ -147,7 +147,7 @@ def main():
     langs = [l for l in ('pt', 'en', 'es') if pronto(l)]
     assert 'pt' in langs
     todos = {l: videos(l) for l in langs}
-    # Release: nomes pêÂºblicos estêÂ¡veis
+    # Release: nomes públicos estáveis
     stage = OUT / 'release'; stage.mkdir(exist_ok=True)
     assets = []
     for vids in todos.values():
@@ -160,9 +160,9 @@ def main():
     if subprocess.run(['gh', 'release', 'view', TAG, '--repo', GH], capture_output=True).returncode:
         notes = stage / 'RELEASE.md'
         notes.write_text(T['pt']['rel'] + f'\n\nAssistir: {PAGES}videos/\n\nFonte: {AREA}\n\n'
-                         'ProduêÂ§êÂ£o: https://linnoff88-dev.github.io/arckhe-codex-claude-video/ (Explicavideos v2)\n\n'
+                         'Produção: https://linnoff88-dev.github.io/arckhe-codex-claude-video/ (Explicavideos v2)\n\n'
                          + '\n'.join(f"- {v['title']}: {int(v['duration'] // 60)}min{int(v['duration'] % 60):02d}s" for v in todos['pt']))
-        sh('gh', 'release', 'create', TAG, '--repo', GH, '--draft', '--title', 'Codex + Claude em vêÂ­deo (v2)', '--notes-file', str(notes))
+        sh('gh', 'release', 'create', TAG, '--repo', GH, '--draft', '--title', 'Codex + Claude em vídeo (v2)', '--notes-file', str(notes))
     have = {a['name']: a['size'] for a in json.loads(sh('gh', 'release', 'view', TAG, '--repo', GH, '--json', 'assets'))['assets']}
     for f in assets:
         if have.get(f.name) != f.stat().st_size:
@@ -170,11 +170,11 @@ def main():
     # Pages
     for lang, vids in todos.items():
         pagina(lang, vids, langs)
-    (REPO / 'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Codex + Claude em vêÂ­deo</title><meta http-equiv="refresh" content="0; url=videos/"><a href="videos/">Assistir</a>\n')
+    (REPO / 'index.html').write_text('<!doctype html><meta charset="utf-8"><title>Codex + Claude em vídeo</title><meta http-equiv="refresh" content="0; url=videos/"><a href="videos/">Assistir</a>\n')
     g = lambda *a: sh('git', '-c', 'user.name=linnoff88-dev', '-c', 'user.email=linnoff88-dev@gmail.com', *a, cwd=REPO)
     g('add', '-A')
     if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=REPO).returncode:
-        g('commit', '-m', f'feat: Codex + Claude em vêÂ­deo (v2) ê¢â¬â {"/".join(l.upper() for l in langs)}: completo, essencial e reel 9:16\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>')
+        g('commit', '-m', f'feat: Codex + Claude em vídeo (v2) — {"/".join(l.upper() for l in langs)}: completo, essencial e reel 9:16\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>')
         g('push', '-q', 'origin', 'HEAD:main')
     sh('gh', 'release', 'edit', TAG, '--repo', GH, '--draft=false')
     for vids in todos.values():
@@ -191,7 +191,7 @@ def main():
                 pass
             time.sleep(30)
         else:
-            sys.exit(f'push e release feitos; Pages ({lang}) ainda nêÂ£o respondeu')
+            sys.exit(f'push e release feitos; Pages ({lang}) ainda não respondeu')
         print('OK', PAGES + pasta(lang) + '/')
 
 
