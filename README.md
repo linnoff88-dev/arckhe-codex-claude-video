@@ -32,7 +32,7 @@ As versões em inglês e espanhol têm avatar e voz do Nei no idioma, com anima�
 
 - Cursos: [Claude → Codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [Codex Básico](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [Master Codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [iClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [MakeClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [DeepClaudeX](https://linnoff88-dev.github.io/arckhe-codex-claude-video/)
 - Kits e referências: [agente-claude-codex](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [Use Both](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) · [claudex](https://github.com/linnoff88-dev/arckhe-claudex) · [Codex Cheat Sheet](https://linnoff88-dev.github.io/arckhe-codex-claude-video/)
-- Área: [eventos.https://linnoff88-dev.github.io/arckhe-codex-claude-video/codex-claude](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) (PT · EN · ES)
+- Área: [eventos.https://linnoff88-dev.github.io/arckhe-codex-claude-video/codex-claude/](https://linnoff88-dev.github.io/arckhe-codex-claude-video/) (PT · EN · ES)
 
 ## Como foi produzido
 
@@ -42,4 +42,4 @@ Níveis e cartão de rotas resumidos do kit *Use Both: Claude + Codex Workflow K
 
 ---
 
-Conteúdo aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-codex-claude-video).
+Conteúdo aberto do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-codex-claude-video/).
