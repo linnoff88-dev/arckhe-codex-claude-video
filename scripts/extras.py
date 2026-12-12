@@ -17,11 +17,11 @@ B2 = json.loads((V2 / f'align/{LANG}-b02.json').read_text())['starts']
 D1 = float(json.loads((V2 / 'verification/blocos-downloads.json').read_text())[f'{LANG}-b01']['duration'])
 # Textos do reel por idioma: kicker, manchetes (a 2ª entra na deixa `virada`), CTA
 TXT = {
-    'pt': dict(kicker='CLAUDE + CODEX · USAR OS DOIS JUNTOS', virada='um planeja', cta='Saiba mais no ARCKHê AI',
+    'pt': dict(kicker='CLAUDE + CODEX · USAR OS DOIS JUNTOS', virada='um planeja', cta='Saiba mais no ARCKHÉ AI',
                heads=['A IA aprova{N}o próprio plano.', 'Um planeja.{N}O outro critica.', 'Mesmo briefing.{N}Artefato real.', 'Comece hoje.{N}Duas rodadas.']),
-    'en': dict(kicker='CLAUDE + CODEX · USING BOTH TOGETHER', virada='one plans', cta='Learn more at ARCKHê AI',
+    'en': dict(kicker='CLAUDE + CODEX · USING BOTH TOGETHER', virada='one plans', cta='Learn more at ARCKHÉ AI',
                heads=['AI approves{N}its own plan.', 'One plans.{N}The other critiques.', 'Same brief.{N}Real artifact.', 'Start today.{N}Two rounds.']),
-    'es': dict(kicker='CLAUDE + CODEX · USAR LOS DOS JUNTOS', virada='uno planifica', cta='Más información en ARCKHê AI',
+    'es': dict(kicker='CLAUDE + CODEX · USAR LOS DOS JUNTOS', virada='uno planifica', cta='Más información en ARCKHÉ AI',
                heads=['La IA aprueba{N}su propio plan.', 'Uno planifica.{N}El otro critica.', 'Mismo briefing.{N}Resultado real.', 'Empieza hoy.{N}Dos rondas.']),
 }[LANG]
 
@@ -111,7 +111,7 @@ def reel():
     for a, b, t in heads:
         fade = r'{\fad(0,180)}' if a == 0 else r'{\fad(220,180)\move(540,230,540,190,0,260)}'
         ev.append(f'Dialogue: 0,{ass_t(a)},{ass_t(b)},Head,,0,0,0,,{fade}{t.replace("{\\N}", chr(92) + "N")}')
-    ev.append(f'Dialogue: 0,{ass_t(total - 5)},{ass_t(total)},Head,,0,0,0,,{{\\fad(220,0)}}eventos.ARCKHê.pro\\N{AMB}/codex-claude')
+    ev.append(f'Dialogue: 0,{ass_t(total - 5)},{ass_t(total)},Head,,0,0,0,,{{\\fad(220,0)}}eventos.ARCKHÉ.pro\\N{AMB}/codex-claude')
     ev.append(f'Dialogue: 1,{ass_t(total - 5)},{ass_t(total)},Cta,,0,0,0,,{{\\fad(220,0)}}{TXT["cta"]}')
     caps = cut_cues(V2 / f'final/{LANG}-b01/captions.srt', segs1)
     off = sum(b - a for a, b in segs1)

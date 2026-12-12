@@ -134,7 +134,7 @@
    ]
   },
   "11": {
-   "takeaway": "eventos.ARCKHê.pro/**codex-claude**",
+   "takeaway": "eventos.ARCKHÉ.pro/**codex-claude**",
    "shots": [
     {"type": "steps", "at": "Por onde começar", "goal": "COMECE AGORA",
      "steps": [
@@ -143,7 +143,7 @@
       {"title": "Plano de um, **crítica do outro**", "at": "Peça o plano"},
       {"title": "**Handoff** antes de fechar", "at": "antes de fechar"}
      ]},
-    {"type": "keyword", "at": "Tudo isso está", "text": "eventos.ARCKHê.pro/**codex-claude**", "sub": "PT · EN · ES · conteúdo aberto do ARCKHê AI", "sub_at": "em português"}
+    {"type": "keyword", "at": "Tudo isso está", "text": "eventos.ARCKHÉ.pro/**codex-claude**", "sub": "PT · EN · ES · conteúdo aberto do ARCKHÉ AI", "sub_at": "em português"}
    ]
   }
  }

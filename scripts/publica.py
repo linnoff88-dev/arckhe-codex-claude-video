@@ -11,44 +11,44 @@ GH = 'linnoff88-dev/codex-claude-video'
 TAG = 'video-v2.0.0'
 BASE = f'https://github.com/{GH}/releases/download/{TAG}/'
 PAGES = 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
-AREA = 'https://eventos.ARCKHê.pro/codex-claude/'
+AREA = 'https://eventos.ARCKHÉ.pro/codex-claude/'
 
 T = {
     'pt': dict(html='pt-BR', nome='Português', bandeira='PT', area=AREA, track='Português',
-               title='Codex + Claude em vídeo · ARCKHê AI',
-               meta='Vídeo explicativo com avatar do Nei: usar Claude e Codex juntos — os seis níveis do Use Both, quem faz o quê e todos os cursos e kits abertos do ARCKHê.',
+               title='Codex + Claude em vídeo · ARCKHÉ AI',
+               meta='Vídeo explicativo com avatar do Nei: usar Claude e Codex juntos — os seis níveis do Use Both, quem faz o quê e todos os cursos e kits abertos do ARCKHÉ.',
                h1='Codex + Claude: <b>um planeja, o outro critica.</b>',
-               lead='Vídeo explicativo com avatar e voz do Nei sobre usar as duas ferramentas juntas: os seis níveis do kit Use Both, quem faz o quê, as três formas de conectar, como os cursos e kits do ARCKHê se integram — e todos os recursos abertos. Três versões: completa, essencial e reel vertical.',
+               lead='Vídeo explicativo com avatar e voz do Nei sobre usar as duas ferramentas juntas: os seis níveis do kit Use Both, quem faz o quê, as três formas de conectar, como os cursos e kits do ARCKHÉ se integram — e todos os recursos abertos. Três versões: completa, essencial e reel vertical.',
                v=[('Completo', 'Tudo o que a área traz: os seis níveis, quem faz o quê, as três formas de conectar, a integração e todos os recursos.'),
                   ('Essencial', 'O gancho, a regra, os seis níveis, os recursos e o primeiro passo.'),
                   ('Reel 9:16', 'Para Shorts, Reels e TikTok.')],
                mp4='Baixar MP4', srt='Baixar legendas', cap='Capítulos', rec='Recursos citados', aberto='Tudo aberto.',
                nav_area='Área Codex + Claude', cursos_pt='',
-               footer='Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Níveis e cartão de rotas resumidos do kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educacional independente, não é produto da OpenAI nem da Anthropic. Conteúdo aberto do <a href="https://ARCKHê AI">ARCKHê AI</a>.',
+               footer='Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Níveis e cartão de rotas resumidos do kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educacional independente, não é produto da OpenAI nem da Anthropic. Conteúdo aberto do <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.',
                rel='Codex + Claude em vídeo — avatar e voz do Nei, animações explicativas sincronizadas à fala e legendas.'),
     'en': dict(html='en', nome='English', bandeira='EN', area=AREA + 'en/', track='English',
-               title='Codex + Claude on video · ARCKHê AI',
-               meta="Explainer video with Nei's avatar: using Claude and Codex together — the six levels of Use Both, who does what, and all of ARCKHê's open courses and kits.",
+               title='Codex + Claude on video · ARCKHÉ AI',
+               meta="Explainer video with Nei's avatar: using Claude and Codex together — the six levels of Use Both, who does what, and all of ARCKHÉ's open courses and kits.",
                h1='Codex + Claude: <b>one plans, the other critiques.</b>',
-               lead="Explainer video with Nei's avatar and voice on using both tools together: the six levels of the Use Both kit, who does what, the three ways to connect them, how ARCKHê's courses and kits fit together — and every open resource. Three versions: full, essential and vertical reel.",
+               lead="Explainer video with Nei's avatar and voice on using both tools together: the six levels of the Use Both kit, who does what, the three ways to connect them, how ARCKHÉ's courses and kits fit together — and every open resource. Three versions: full, essential and vertical reel.",
                v=[('Full', 'Everything the section covers: the six levels, who does what, the three ways to connect, the integration and all resources.'),
                   ('Essential', 'The hook, the rule, the six levels, the resources and the first step.'),
                   ('Reel 9:16', 'For Shorts, Reels and TikTok.')],
                mp4='Download MP4', srt='Download subtitles', cap='Chapters', rec='Resources mentioned', aberto='All open.',
                nav_area='Codex + Claude section', cursos_pt='Most courses and kits are in Portuguese.',
-               footer='Made with <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Levels and route card summarized from the Use Both kit (Prompt Advisers / Mark Kashef, MIT). Independent educational resource, not a product of OpenAI or Anthropic. Open content from <a href="https://ARCKHê AI">ARCKHê AI</a>.',
+               footer='Made with <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Levels and route card summarized from the Use Both kit (Prompt Advisers / Mark Kashef, MIT). Independent educational resource, not a product of OpenAI or Anthropic. Open content from <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.',
                rel=None),
     'es': dict(html='es', nome='Español', bandeira='ES', area=AREA + 'es/', track='Español',
-               title='Codex + Claude en video · ARCKHê AI',
-               meta='Video explicativo con el avatar de Nei: usar Claude y Codex juntos — los seis niveles de Use Both, quién hace qué y todos los cursos y kits abiertos de ARCKHê.',
+               title='Codex + Claude en video · ARCKHÉ AI',
+               meta='Video explicativo con el avatar de Nei: usar Claude y Codex juntos — los seis niveles de Use Both, quién hace qué y todos los cursos y kits abiertos de ARCKHÉ.',
                h1='Codex + Claude: <b>uno planifica, el otro critica.</b>',
-               lead='Video explicativo con el avatar y la voz de Nei sobre usar las dos herramientas juntas: los seis niveles del kit Use Both, quién hace qué, las tres formas de conectarlas, cómo se integran los cursos y kits de ARCKHê — y todos los recursos abiertos. Tres versiones: completa, esencial y reel vertical.',
+               lead='Video explicativo con el avatar y la voz de Nei sobre usar las dos herramientas juntas: los seis niveles del kit Use Both, quién hace qué, las tres formas de conectarlas, cómo se integran los cursos y kits de ARCKHÉ — y todos los recursos abiertos. Tres versiones: completa, esencial y reel vertical.',
                v=[('Completo', 'Todo lo que trae la sección: los seis niveles, quién hace qué, las tres formas de conectar, la integración y todos los recursos.'),
                   ('Esencial', 'El gancho, la regla, los seis niveles, los recursos y el primer paso.'),
                   ('Reel 9:16', 'Para Shorts, Reels y TikTok.')],
                mp4='Descargar MP4', srt='Descargar subtítulos', cap='Capítulos', rec='Recursos citados', aberto='Todo abierto.',
                nav_area='Sección Codex + Claude', cursos_pt='La mayoría de los cursos y kits está en portugués.',
-               footer='Producido con <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Niveles y tarjeta de rutas resumidos del kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educativo independiente, no es un producto de OpenAI ni de Anthropic. Contenido abierto de <a href="https://ARCKHê AI">ARCKHê AI</a>.',
+               footer='Producido con <a href="https://linnoff88-dev.github.io/arckhe-codex-claude-video/ v2</a>. Niveles y tarjeta de rutas resumidos del kit Use Both (Prompt Advisers / Mark Kashef, MIT). Recurso educativo independiente, no es un producto de OpenAI ni de Anthropic. Contenido abierto de <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.',
                rel=None),
 }
 RECURSOS = [('Claude → Codex', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/ ('Codex Básico', 'https://linnoff88-dev.github.io/arckhe-codex-claude-video/
@@ -131,7 +131,7 @@ def pagina(lang, vids, langs):
     page = f'''<!doctype html><html lang="{t['html']}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{t['title']}</title><meta name="description" content="{html.escape(t['meta'])}">{alternos}
 {CSS}</head>
-<body><main><nav><span class="langs">{seletor}</span><a href="https://ARCKHê AI">ARCKHê AI</a> · <a href="{t['area']}">{t['nav_area']}</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
+<body><main><nav><span class="langs">{seletor}</span><a href="https://ARCKHÉ AI">ARCKHÉ AI</a> · <a href="{t['area']}">{t['nav_area']}</a> · <a href="https://github.com/{GH}">GitHub</a></nav>
 <h1>{t['h1']}</h1>
 <p class="lead">{t['lead']}</p>
 {''.join(cards)}

@@ -472,7 +472,7 @@
       ]
     },
     "11": {
-      "takeaway": "eventos.ARCKHê.pro/**codex-claude**",
+      "takeaway": "eventos.ARCKHÉ.pro/**codex-claude**",
       "shots": [
         {
           "type": "steps",
@@ -500,8 +500,8 @@
         {
           "type": "keyword",
           "at": "Todo esto está",
-          "text": "eventos.ARCKHê.pro/**codex-claude**",
-          "sub": "PT · EN · ES · contenido abierto de ARCKHê AI",
+          "text": "eventos.ARCKHÉ.pro/**codex-claude**",
+          "sub": "PT · EN · ES · contenido abierto de ARCKHÉ AI",
           "sub_at": "en portugués, inglés y español"
         }
       ]

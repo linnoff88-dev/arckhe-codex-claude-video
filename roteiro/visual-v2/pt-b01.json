@@ -18,7 +18,7 @@
      "left": {"title": "CLAUDE", "at": "Claude e Codex", "tone": "neutral", "lines": [{"text": "faz uma parte", "at": "cada um faz"}]},
      "right": {"title": "CODEX", "at": "e o outro confere", "tone": "good", "lines": [{"text": "confere o **artefato real**", "at": "o artefato real"}]},
      "verdict": {"text": "Os dois **juntos**", "at": "usar os dois juntos"}},
-    {"type": "bullets", "at": "tudo o que o", "title": "PRONTO NO ARCKHê", "layout": "row",
+    {"type": "bullets", "at": "tudo o que o", "title": "PRONTO NO ARCKHÉ", "layout": "row",
      "items": [
       {"text": "**Cursos**", "icon": "book", "at": "cursos"},
       {"text": "**Kits**", "icon": "box", "at": "kits e ferramentas"},
